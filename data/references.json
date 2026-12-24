@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "categories": ["법령", "기관", "개발", "기타"],
+  "items": [
+    {
+      "id": "law-go-kr",
+      "title": "국가법령정보센터",
+      "url": "https://www.law.go.kr/",
+      "category": "법령",
+      "tags": ["법령", "판례", "행정규칙"],
+      "summary": "법제처가 운영하는 현행 법령·판례·행정규칙·자치법규 원문 검색 사이트.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "nfa-go-kr",
+      "title": "소방청",
+      "url": "https://www.nfa.go.kr/",
+      "category": "기관",
+      "tags": ["소방", "정부기관"],
+      "summary": "소방청 공식 사이트. 보도자료, 통계, 정책 자료 게시.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "github-pages-docs",
+      "title": "GitHub Pages 문서",
+      "url": "https://docs.github.com/en/pages",
+      "category": "개발",
+      "tags": ["github", "배포", "정적사이트"],
+      "summary": "GitHub Pages 설정·배포·커스텀 도메인 공식 문서. 이 허브의 배포 방식 근거.",
+      "added": "2026-12-24"
+    }
+  ]
+}

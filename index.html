@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything Hub</title>
+<meta name="description" content="레퍼런스 데이터 허브. 기계 판독용 원본: data/references.json">
+<link rel="alternate" type="application/json" href="data/references.json" title="레퍼런스 원본 데이터">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Everything Hub</h1>
+    <p id="count" class="muted" aria-live="polite"></p>
+  </div>
+  <a class="raw" href="data/references.json">JSON 원본</a>
+</header>
+
+<main>
+  <div class="controls">
+    <label class="search">
+      <span class="sr">검색</span>
+      <input id="q" type="search" placeholder="제목, 요약, 태그, 주소 검색  ( / )" autocomplete="off">
+    </label>
+    <div id="cats" class="chips" role="group" aria-label="분류"></div>
+    <div id="active-tag" hidden></div>
+  </div>
+
+  <ul id="list" class="list"></ul>
+  <p id="empty" class="empty" hidden>조건에 맞는 자료가 없습니다.</p>
+  <p id="error" class="empty" hidden></p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
