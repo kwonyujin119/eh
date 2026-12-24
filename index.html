@@ -4,33 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Everything Hub</title>
-<meta name="description" content="레퍼런스 데이터 허브. 기계 판독용 원본: data/references.json">
-<link rel="alternate" type="application/json" href="data/references.json" title="레퍼런스 원본 데이터">
+<meta name="description" content="레퍼런스 데이터 허브. 기계 판독용 원본: data/gallery.json, data/references.json">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="data/gallery.json" title="이미지 레퍼런스 원본">
+<link rel="alternate" type="application/json" href="data/references.json" title="링크 레퍼런스 원본">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <div class="brand">
-    <h1>Everything Hub</h1>
-    <p id="count" class="muted" aria-live="polite"></p>
-  </div>
-  <a class="raw" href="data/references.json">JSON 원본</a>
+  <a class="brand" href="./" aria-label="Everything Hub 처음으로">
+    <img src="logo.svg" alt="" width="40" height="40">
+    <span class="brand-text"><strong>Everything Hub</strong><span id="count" class="muted" aria-live="polite"></span></span>
+  </a>
+  <nav id="nav" class="nav" aria-label="메뉴">
+    <span class="nav-pill" aria-hidden="true"></span>
+    <a href="#view=trucks" data-view="trucks">소방차</a>
+    <a href="#view=firefighters" data-view="firefighters">소방관</a>
+    <a href="#view=symbols" data-view="symbols">심벌</a>
+    <a href="#view=fx" data-view="fx">3D·효과</a>
+    <a href="#view=links" data-view="links">링크</a>
+  </nav>
 </header>
 
 <main>
   <div class="controls">
     <label class="search">
       <span class="sr">검색</span>
-      <input id="q" type="search" placeholder="제목, 요약, 태그, 주소 검색  ( / )" autocomplete="off">
+      <input id="q" type="search" placeholder="검색  ( / )" autocomplete="off">
     </label>
     <div id="cats" class="chips" role="group" aria-label="분류"></div>
     <div id="active-tag" hidden></div>
   </div>
 
-  <ul id="list" class="list"></ul>
+  <div id="view">
+    <ul id="grid" class="grid" hidden></ul>
+    <ul id="list" class="list" hidden></ul>
+  </div>
   <p id="empty" class="empty" hidden>조건에 맞는 자료가 없습니다.</p>
   <p id="error" class="empty" hidden></p>
 </main>
+
+<footer class="foot muted">
+  이미지는 각 원저작자의 것이며 표시된 라이선스를 따릅니다. 원본:
+  <a id="raw" href="data/gallery.json">JSON</a>
+</footer>
 
 <script src="app.js"></script>
 </body>

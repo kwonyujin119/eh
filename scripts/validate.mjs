@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// data/references.json 검증. 의존성 없음. 실패 시 종료코드 1.
-import { readFileSync } from 'node:fs';
+// data/references.json, data/gallery.json 검증. 의존성 없음. 실패 시 종료코드 1.
+import { readFileSync, existsSync } from 'node:fs';
 
 const path = new URL('../data/references.json', import.meta.url);
 const errors = [];
@@ -36,6 +36,34 @@ const ID = /^[a-z0-9][a-z0-9-]*$/;
   if (typeof it.summary !== 'string' || !it.summary.trim()) err('summary 필수');
   if (!DATE.test(it.added ?? '')) err('added는 YYYY-MM-DD');
   if (it.updated !== undefined && !DATE.test(it.updated)) err('updated는 YYYY-MM-DD');
+  if (it.section !== undefined && it.section !== 'fx') err('section은 생략하거나 "fx"');
+});
+
+// ----- 갤러리 -----
+const root = new URL('../', import.meta.url);
+let gal = { items: [] };
+try {
+  gal = JSON.parse(readFileSync(new URL('data/gallery.json', root), 'utf8'));
+} catch (e) {
+  errors.push(`gallery.json 파싱 실패: ${e.message}`);
+}
+const sections = new Set(Object.keys(gal.sections ?? {}));
+const isHttp = (u) => { try { return ['http:', 'https:'].includes(new URL(u).protocol); } catch { return false; } };
+(gal.items ?? []).forEach((it, i) => {
+  const at = `gallery.items[${i}]${it?.id ? ` (${it.id})` : ''}`;
+  const err = (m) => errors.push(`${at}: ${m}`);
+  if (typeof it.id !== 'string' || !ID.test(it.id)) err('id는 소문자·숫자·하이픈만');
+  else if (ids.has(it.id)) err('id 중복');
+  else ids.add(it.id);
+  if (!sections.has(it.section)) err(`section "${it.section}"이 sections 목록에 없음`);
+  if (typeof it.title !== 'string' || !it.title.trim()) err('title 필수');
+  if (typeof it.image !== 'string' || !/^images\/[\w\-./]+$/.test(it.image) || it.image.includes('..')) err('image는 images/ 아래 상대경로');
+  else if (!existsSync(new URL(it.image, root))) err(`이미지 파일 없음: ${it.image}`);
+  if (!isHttp(it.page)) err('page(원본 출처 주소) 필수');
+  if (typeof it.author !== 'string' || !it.author.trim()) err('author 필수');
+  if (typeof it.license !== 'string' || !it.license.trim()) err('license 필수');
+  if (it.licenseUrl !== undefined && !isHttp(it.licenseUrl)) err('licenseUrl은 http(s) 주소');
+  if (!DATE.test(it.added ?? '')) err('added는 YYYY-MM-DD');
 });
 
 if (errors.length) {
@@ -43,4 +71,4 @@ if (errors.length) {
   console.error(`\n실패: 오류 ${errors.length}건`);
   process.exit(1);
 }
-console.log(`통과: ${data.items.length}건`);
+console.log(`통과: 링크 ${data.items.length}건, 이미지 ${gal.items.length}건`);

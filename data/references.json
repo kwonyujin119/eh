@@ -1,13 +1,27 @@
 {
   "version": 1,
-  "categories": ["법령", "기관", "개발", "이미지", "기타"],
+  "categories": [
+    "법령",
+    "기관",
+    "개발",
+    "이미지",
+    "3D",
+    "인터랙션",
+    "셰이더",
+    "에셋",
+    "기타"
+  ],
   "items": [
     {
       "id": "law-go-kr",
       "title": "국가법령정보센터",
       "url": "https://www.law.go.kr/",
       "category": "법령",
-      "tags": ["법령", "판례", "행정규칙"],
+      "tags": [
+        "법령",
+        "판례",
+        "행정규칙"
+      ],
       "summary": "법제처가 운영하는 현행 법령·판례·행정규칙·자치법규 원문 검색 사이트.",
       "added": "2026-12-24"
     },
@@ -16,7 +30,10 @@
       "title": "소방청",
       "url": "https://www.nfa.go.kr/",
       "category": "기관",
-      "tags": ["소방", "정부기관"],
+      "tags": [
+        "소방",
+        "정부기관"
+      ],
       "summary": "소방청 공식 사이트. 보도자료, 통계, 정책 자료 게시.",
       "added": "2026-12-24"
     },
@@ -25,7 +42,11 @@
       "title": "GitHub Pages 문서",
       "url": "https://docs.github.com/en/pages",
       "category": "개발",
-      "tags": ["github", "배포", "정적사이트"],
+      "tags": [
+        "github",
+        "배포",
+        "정적사이트"
+      ],
       "summary": "GitHub Pages 설정·배포·커스텀 도메인 공식 문서. 이 허브의 배포 방식 근거.",
       "added": "2026-12-24"
     },
@@ -34,7 +55,12 @@
       "title": "인천소방 119회복지원차 사진",
       "url": "https://www.incheon.go.kr/119/NE0506/2180722",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "회복지원차", "실내"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "회복지원차",
+        "실내"
+      ],
       "summary": "2024년 인천소방 119회복지원차 도입 행사 사진 3장. 대형버스형 차량의 옆면 도색과 좌석이 있는 실내를 볼 때 쓴다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -43,7 +69,12 @@
       "title": "인천소방 펌프차 옆면 도색 사진(무상양여 기증식)",
       "url": "https://www.incheon.go.kr/119/NE0506/2180772",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "펌프차", "도색"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "펌프차",
+        "도색"
+      ],
       "summary": "2024년 소방차량 무상양여 기증식 사진 2장. 앞뒤 2열 문이 있는 운전실, 노랑·빨강 사선 띠, 적재함의 119 표시를 볼 때 쓴다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -52,7 +83,13 @@
       "title": "인천국제공항 긴급구조훈련 대원 복장 사진",
       "url": "https://www.incheon.go.kr/119/NE0506/3022570",
       "category": "이미지",
-      "tags": ["인천소방", "대원", "방화복", "헬멧", "훈련"],
+      "tags": [
+        "인천소방",
+        "대원",
+        "방화복",
+        "헬멧",
+        "훈련"
+      ],
       "summary": "2025년 인천국제공항 긴급구조훈련 사진 2장. 방화복과 여러 색 헬멧, 주황색 활동복을 볼 때 쓴다. 여러 기관이 함께한 훈련이라 모두 인천소방 복장은 아닐 수 있다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -61,7 +98,12 @@
       "title": "인천형 소방로봇·저상소방차 시연회 사진",
       "url": "https://www.incheon.go.kr/119/NE0506/3069212",
       "category": "이미지",
-      "tags": ["인천소방", "장비", "소방로봇", "대원"],
+      "tags": [
+        "인천소방",
+        "장비",
+        "소방로봇",
+        "대원"
+      ],
       "summary": "2026년 시연회 단체 사진 1장. 119 표시가 있는 대형 방수 장비와 방화복·활동복 차림을 볼 때 쓴다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -70,7 +112,12 @@
       "title": "고성능펌프차(SKY CAFS) 시연 사진",
       "url": "https://www.incheon.go.kr/119/NE0506/3085844",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "펌프차", "적재함"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "펌프차",
+        "적재함"
+      ],
       "summary": "2026년 고성능펌프차 시연 사진 1장. 열린 적재함과 활동복 차림을 볼 때 쓴다. 차량 전체 모습은 나오지 않는다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -79,7 +126,12 @@
       "title": "인천소방 기관별 차량 현황표",
       "url": "https://www.incheon.go.kr/119/NE070101",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "현황", "통계"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "현황",
+        "통계"
+      ],
       "summary": "인천소방 관서별 펌프차·물탱크차·지휘차·구급차 등의 보유 대수 표. 사진은 없고, 장면에 나올 차종을 정할 때 쓴다. 공공누리 제1유형(출처표시).",
       "added": "2026-12-24"
     },
@@ -88,7 +140,12 @@
       "title": "인천중부소방서 구급차 사진(형광노랑 도색)",
       "url": "https://commons.wikimedia.org/wiki/File:Ambulances_in_Incheon_Jungbu.JPG",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "구급차", "도색"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "구급차",
+        "도색"
+      ],
       "summary": "2014년에 찍은 인천중부소방서 구급차. 흰색과 형광노랑 도색을 앞 비스듬한 각도에서 볼 때 쓴다. 지금 도색과 다를 수 있다. CC BY-SA 3.0, hyolee2.",
       "added": "2026-12-24"
     },
@@ -97,7 +154,12 @@
       "title": "인천중부소방서 구급차 사진(이전 도색)",
       "url": "https://commons.wikimedia.org/wiki/File:Ambulances_in_Incheon_Jungbu_2.JPG",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "구급차", "도색"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "구급차",
+        "도색"
+      ],
       "summary": "흰색과 빨강 이전 도색 구급차의 옆모습. 옛 도색을 구분할 때 쓰고 현재 차량의 기준으로는 쓰지 않는다. CC BY-SA 3.0, hyolee2.",
       "added": "2026-12-24"
     },
@@ -106,7 +168,12 @@
       "title": "인천서부소방서 구급차 사진",
       "url": "https://commons.wikimedia.org/wiki/File:Ambulances_in_Incheon_Seobu.JPG",
       "category": "이미지",
-      "tags": ["인천소방", "차량", "구급차", "도색"],
+      "tags": [
+        "인천소방",
+        "차량",
+        "구급차",
+        "도색"
+      ],
       "summary": "흰색과 형광노랑 도색 구급차를 오른쪽 앞에서 찍은 사진. 중부소방서 사진과 반대쪽 옆면을 볼 때 쓴다. CC BY-SA 3.0, hyolee2.",
       "added": "2026-12-24"
     },
@@ -115,7 +182,12 @@
       "title": "인천중부소방서 119구조대 차고 사진",
       "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EC%A4%91%EB%B6%80%EC%86%8C%EB%B0%A9%EC%84%9C_119_%EA%B5%AC%EC%A1%B0%EB%8C%80.jpg",
       "category": "이미지",
-      "tags": ["인천소방", "청사", "차고", "차량"],
+      "tags": [
+        "인천소방",
+        "청사",
+        "차고",
+        "차량"
+      ],
       "summary": "2016년에 올라온 구조대 청사 사진. 열린 차고 안에 선 소방차 앞모습을 볼 때 쓴다. 폭 424픽셀로 작다. CC BY-SA 1.0, 메이.",
       "added": "2026-12-24"
     },
@@ -124,7 +196,12 @@
       "title": "인천송도소방서 청사와 소방차 사진",
       "url": "https://commons.wikimedia.org/wiki/File:Incheon_Songdo_Fire_Station.JPG",
       "category": "이미지",
-      "tags": ["인천소방", "청사", "차고", "차량"],
+      "tags": [
+        "인천소방",
+        "청사",
+        "차고",
+        "차량"
+      ],
       "summary": "2017년에 찍은 송도소방서 청사. 차고 문과 앞마당에 선 소방차의 옆모습을 함께 볼 때 쓴다. CC BY-SA 4.0, hyolee2.",
       "added": "2026-12-24"
     },
@@ -133,7 +210,12 @@
       "title": "인천송도소방서 앞마당 사진(2024)",
       "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EC%86%A1%EB%8F%84%EC%86%8C%EB%B0%A9%EC%84%9C_%EB%AF%B8%EB%9E%98119%EC%95%88%EC%A0%84%EC%84%BC%ED%84%B0_%EC%A3%BC%EC%B0%A8%EC%9E%A5_2024.jpg",
       "category": "이미지",
-      "tags": ["인천소방", "청사", "차고", "구급차"],
+      "tags": [
+        "인천소방",
+        "청사",
+        "차고",
+        "구급차"
+      ],
       "summary": "2024년에 찍은 송도소방서·미래119안전센터 앞마당. 최근 구급차 도색과 청사 배치를 볼 때 쓴다. CC BY-SA 4.0, Narubaru7.",
       "added": "2026-12-24"
     },
@@ -142,7 +224,11 @@
       "title": "인천공단소방서 청사와 차고 사진",
       "url": "https://commons.wikimedia.org/wiki/File:Incheon_Gongdan_Fire_Station.JPG",
       "category": "이미지",
-      "tags": ["인천소방", "청사", "차고"],
+      "tags": [
+        "인천소방",
+        "청사",
+        "차고"
+      ],
       "summary": "2014년에 찍은 공단소방서. 여러 칸짜리 열린 차고에 소방차가 줄지어 선 모습을 볼 때 쓴다. CC BY-SA 3.0, hyolee2.",
       "added": "2026-12-24"
     },
@@ -151,8 +237,150 @@
       "title": "인천공단소방서 소래119안전센터 청사 사진",
       "url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B3%B5%EB%8B%A8%EC%86%8C%EB%B0%A9%EC%84%9C_%EC%86%8C%EB%9E%98119%EC%95%88%EC%A0%84%EC%84%BC%ED%84%B0.jpg",
       "category": "이미지",
-      "tags": ["인천소방", "청사", "안전센터"],
+      "tags": [
+        "인천소방",
+        "청사",
+        "안전센터"
+      ],
       "summary": "2026년 1월에 찍은 소래119안전센터 정면. 최근 안전센터의 외벽, 차고 문, 간판을 볼 때 쓴다. CC BY 4.0, Narubaru7.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "three-js",
+      "section": "fx",
+      "title": "three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "category": "3D",
+      "tags": [
+        "webgl",
+        "webgpu",
+        "라이브러리"
+      ],
+      "summary": "가장 널리 쓰이는 웹 3D 라이브러리. 저장소의 examples 폴더가 효과별 구현 레퍼런스.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "react-three-fiber",
+      "section": "fx",
+      "title": "React Three Fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "category": "3D",
+      "tags": [
+        "react",
+        "three.js"
+      ],
+      "summary": "three.js를 React 컴포넌트로 다루는 렌더러. React 기반 3D 화면의 표준.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "drei",
+      "section": "fx",
+      "title": "drei",
+      "url": "https://github.com/pmndrs/drei",
+      "category": "3D",
+      "tags": [
+        "react",
+        "three.js",
+        "헬퍼"
+      ],
+      "summary": "React Three Fiber용 헬퍼 모음. 카메라 컨트롤, 환경광, 텍스트, 스크롤 연동 등 완성된 부품.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "babylon-js",
+      "section": "fx",
+      "title": "Babylon.js",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "category": "3D",
+      "tags": [
+        "webgl",
+        "webgpu",
+        "엔진"
+      ],
+      "summary": "물리·GUI·에디터를 포함한 풀 스택 웹 3D 엔진. three.js의 대안.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "model-viewer",
+      "section": "fx",
+      "title": "model-viewer",
+      "url": "https://github.com/google/model-viewer",
+      "category": "3D",
+      "tags": [
+        "웹컴포넌트",
+        "glb",
+        "ar"
+      ],
+      "summary": "태그 하나로 3D 모델을 회전·확대·AR 표시하는 웹 컴포넌트. 정적 페이지에 3D를 넣는 가장 쉬운 방법.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "gsap",
+      "section": "fx",
+      "title": "GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "category": "인터랙션",
+      "tags": [
+        "애니메이션",
+        "스크롤",
+        "타임라인"
+      ],
+      "summary": "타임라인 기반 애니메이션 라이브러리. ScrollTrigger로 스크롤 연동 효과 구현.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "lenis",
+      "section": "fx",
+      "title": "Lenis",
+      "url": "https://github.com/darkroomengineering/lenis",
+      "category": "인터랙션",
+      "tags": [
+        "스크롤",
+        "부드러운스크롤"
+      ],
+      "summary": "부드러운 스크롤 라이브러리. 스크롤 연동 3D·패럴랙스 효과의 기반으로 쓰임.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "theatre-js",
+      "section": "fx",
+      "title": "Theatre.js",
+      "url": "https://github.com/theatre-js/theatre",
+      "category": "인터랙션",
+      "tags": [
+        "모션",
+        "에디터",
+        "three.js"
+      ],
+      "summary": "브라우저에서 키프레임을 편집하는 모션 디자인 도구. three.js 장면 연출에 사용.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "book-of-shaders",
+      "section": "fx",
+      "title": "The Book of Shaders",
+      "url": "https://github.com/patriciogonzalezvivo/thebookofshaders",
+      "category": "셰이더",
+      "tags": [
+        "glsl",
+        "교재"
+      ],
+      "summary": "프래그먼트 셰이더 입문서. 노이즈·패턴·도형 그리기를 단계별로 설명.",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "poly-haven",
+      "section": "fx",
+      "title": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "category": "에셋",
+      "tags": [
+        "hdri",
+        "텍스처",
+        "3d모델",
+        "cc0"
+      ],
+      "summary": "CC0 라이선스의 HDRI·텍스처·3D 모델 라이브러리. 출처 표기 없이 사용 가능.",
       "added": "2026-12-24"
     }
   ]
