@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // data/references.json, data/gallery.json 검증. 의존성 없음. 실패 시 종료코드 1.
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 
 const path = new URL('../data/references.json', import.meta.url);
 const errors = [];
@@ -59,6 +59,8 @@ const isHttp = (u) => { try { return ['http:', 'https:'].includes(new URL(u).pro
   if (typeof it.title !== 'string' || !it.title.trim()) err('title 필수');
   if (typeof it.image !== 'string' || !/^images\/[\w\-./]+$/.test(it.image) || it.image.includes('..')) err('image는 images/ 아래 상대경로');
   else if (!existsSync(new URL(it.image, root))) err(`이미지 파일 없음: ${it.image}`);
+  else if (statSync(new URL(it.image, root)).size > 1024 * 1024) err(`이미지가 1MB를 넘음: ${it.image}`);
+  if (it.tags !== undefined && (!Array.isArray(it.tags) || it.tags.some((t) => typeof t !== 'string' || !t.trim()))) err('tags는 문자열 배열');
   if (!isHttp(it.page)) err('page(원본 출처 주소) 필수');
   if (typeof it.author !== 'string' || !it.author.trim()) err('author 필수');
   if (typeof it.license !== 'string' || !it.license.trim()) err('license 필수');

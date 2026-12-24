@@ -28,25 +28,41 @@
 | `updated` | - | YYYY-MM-DD |
 | `section` | - | `"fx"`면 `3D·효과` 메뉴, 생략하면 `링크` 메뉴 |
 
-## 이미지 추가 (`data/gallery.json`)
+## 이미지 올리기 (`data/gallery.json`)
 
-이미지 파일은 `images/<section>/` 아래에 넣는다. 긴 변 500px 안팎의 썸네일이면 충분하다.
+메뉴 `소방차`·`소방관`·`심벌`은 이 파일의 `section` 값(`trucks`·`firefighters`·`symbols`)으로 채워진다. 지금은 모두 비어 있다.
+
+1. 이미지를 내려받는다. 긴 변 1200px 이하, 1MB 이하, 형식은 jpg·png·webp·svg.
+2. 등록 명령을 실행한다. 파일 복사와 id 부여, JSON 추가를 한 번에 한다.
+
+   ```
+   node scripts/add-image.mjs --section trucks --file /tmp/사진.jpg \
+     --title "인천소방 119회복지원차 (2026)" \
+     --page https://출처-페이지-주소 --author "인천소방본부" \
+     --license "공공누리 제1유형" --tags "회복지원차,2026"
+   ```
+
+   선택 옵션: `--license-url`, `--source`
+3. `node scripts/validate.mjs` 가 통과하는지 확인한다.
+4. `git pull --rebase origin main` 후 커밋하고 `main`에 푸시한다. 1~2분 뒤 사이트에 반영된다.
+
+여러 세션이 동시에 올리므로 푸시가 거부되면 다시 `git pull --rebase` 한다. `data/gallery.json`에서 충돌이 나면 양쪽 항목을 모두 남긴다.
+
+손으로 JSON을 고칠 때의 필드 규칙:
 
 | 필드 | 필수 | 규칙 |
 |---|---|---|
-| `id` | O | 소문자·숫자·하이픈, 두 파일 전체에서 유일 |
-| `section` | O | 최상위 `sections`의 키 (`trucks`, `firefighters`, `symbols`) |
-| `title` | O | 이미지 설명 |
+| `id` | O | 소문자·숫자·하이픈, 두 데이터 파일 전체에서 유일 |
+| `section` | O | `trucks`, `firefighters`, `symbols` 중 하나 |
+| `title` | O | 무엇이 찍혔는지. 촬영 연도를 알면 괄호로 적는다 |
 | `image` | O | `images/`로 시작하는 저장소 내 상대경로 |
-| `width`, `height` | - | 이미지 픽셀 크기 |
 | `page` | O | 원본 출처 페이지 주소 |
-| `author` | O | 저작자. 모르면 `저작자 미상` |
-| `license` | O | 라이선스 이름 (예: `CC BY-SA 4.0`) |
-| `licenseUrl` | - | 라이선스 전문 주소 |
-| `source` | - | 출처 서비스 이름 |
+| `author` | O | 저작자 또는 제공 기관 |
+| `license` | O | 라이선스 이름 (예: `공공누리 제1유형`, `CC BY-SA 4.0`) |
+| `licenseUrl`, `source`, `tags`, `width`, `height` | - | 선택 |
 | `added` | O | YYYY-MM-DD |
 
-커밋 전에 반드시 실행: `node scripts/validate.mjs`
+수록 기준: 사용자는 2026년에 촬영·공개된 이미지만 원한다. 그보다 오래된 이미지는 올리지 않는다.
 
 ## 금지
 

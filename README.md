@@ -17,6 +17,6 @@ python3 -m http.server 8000
 
 GitHub 저장소 Settings > Pages 에서 `main` 브랜치 루트를 지정한다.
 
-## 이미지 출처
+## 이미지 올리기
 
-`images/`의 심벌은 Wikimedia Commons에서 가져왔다. 저작자와 라이선스는 `data/gallery.json`의 각 항목과 화면의 이미지 설명에 표기되어 있다.
+`node scripts/add-image.mjs` 로 등록한다. 사용법과 수록 기준은 `AGENTS.md` 참고. 저작자와 라이선스는 각 항목과 화면의 이미지 설명에 표기된다.
