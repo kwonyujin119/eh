@@ -278,114 +278,6 @@
       "added": "2026-12-24"
     },
     {
-      "id": "firefighters-005",
-      "section": "firefighters",
-      "title": "방화복 · 공기호흡기 착용 전신 (2026)",
-      "image": "images/firefighters/firefighters-005.jpg",
-      "width": 312,
-      "height": 520,
-      "page": "https://kwonyujin119.github.io/test0/assets/edu-firefighter.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-006",
-      "section": "firefighters",
-      "title": "지휘관 — 화면 확인 · 무전 (2026)",
-      "image": "images/firefighters/firefighters-006.jpg",
-      "width": 507,
-      "height": 298,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-sop1.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-007",
-      "section": "firefighters",
-      "title": "지휘관 — 상황판 (2026)",
-      "image": "images/firefighters/firefighters-007.jpg",
-      "width": 533,
-      "height": 298,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-sop3.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-008",
-      "section": "firefighters",
-      "title": "현장지휘관 — 모니터 (2026)",
-      "image": "images/firefighters/firefighters-008.jpg",
-      "width": 800,
-      "height": 415,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-cmd.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-009",
-      "section": "firefighters",
-      "title": "지휘관 — 드론 영상 (2026)",
-      "image": "images/firefighters/firefighters-009.jpg",
-      "width": 656,
-      "height": 559,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-cover-top.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-010",
-      "section": "firefighters",
-      "title": "지휘역량강화센터 — 뒷모습 (2026)",
-      "image": "images/firefighters/firefighters-010.jpg",
-      "width": 582,
-      "height": 800,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-hero.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
       "id": "firefighters-011",
       "section": "firefighters",
       "title": "현장 회의 — 47 AI 와 대원들 (2026)",
@@ -429,24 +321,6 @@
       "width": 800,
       "height": 555,
       "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-roles.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "id": "firefighters-014",
-      "section": "firefighters",
-      "title": "현장 드론 · 진압대원 (2026)",
-      "image": "images/firefighters/firefighters-014.jpg",
-      "width": 732,
-      "height": 450,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-lz.jpg",
       "author": "PRES 교안 자료(AI 생성 이미지)",
       "license": "자체 제작 · 교육용 자유 이용",
       "source": "PRES 교안",
@@ -621,25 +495,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "firefighters-023",
-      "section": "firefighters",
-      "title": "노란 헬멧 소방관 아바타 (2026)",
-      "image": "images/firefighters/firefighters-023.png",
-      "width": 256,
-      "height": 256,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/embedded__ictc-avatar.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 10장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
       "id": "firefighters-024",
       "section": "firefighters",
       "title": "탁자에서 회의하는 소방관 삽화 (2026)",
@@ -650,63 +505,6 @@
       "author": "PRES 교안 자료(AI 생성 이미지)",
       "license": "자체 제작 · 교육용 자유 이용",
       "source": "PRES 교안 · 304. 47플랫폼 9장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-025",
-      "section": "firefighters",
-      "title": "빈 칠판 앞 고민하는 소방관 (2026)",
-      "image": "images/firefighters/firefighters-025.jpg",
-      "width": 640,
-      "height": 477,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/embedded__ictc-empty.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 10장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-026",
-      "section": "firefighters",
-      "title": "책상에서 기록하는 소방관 (2026)",
-      "image": "images/firefighters/firefighters-026.png",
-      "width": 560,
-      "height": 581,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/embedded__ictc-ilEmpty.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 9장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-027",
-      "section": "firefighters",
-      "title": "무전기 든 소방관 삽화 (2026)",
-      "image": "images/firefighters/firefighters-027.png",
-      "width": 320,
-      "height": 347,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/embedded__ictc-offline.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 10장",
       "tags": [
         "소방관",
         "AI 생성",
@@ -878,25 +676,6 @@
       "author": "PRES 교안 자료(직접 제작)",
       "license": "자체 제작 · 교육용 자유 이용",
       "source": "PRES 교안 · 304. 47플랫폼 7장",
-      "tags": [
-        "만든 이미지",
-        "디자인",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "made-011",
-      "section": "made",
-      "title": "방화복 AI 로봇 3D 아이콘 (2026)",
-      "image": "images/made/made-011.png",
-      "width": 256,
-      "height": 256,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/img__3d__ai-agent.webp",
-      "author": "PRES 교안 자료(직접 제작)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 5장",
       "tags": [
         "만든 이미지",
         "디자인",
@@ -1324,25 +1103,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "firefighters-028",
-      "section": "firefighters",
-      "title": "책 들고 안내하는 소방관 삽화 (2026)",
-      "image": "images/firefighters/firefighters-028.png",
-      "width": 360,
-      "height": 675,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/img__ai-hello.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 2장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
       "id": "firefighters-029",
       "section": "firefighters",
       "title": "점검표 옆 엄지 든 소방관 (2026)",
@@ -1374,25 +1134,6 @@
       "source": "PRES 교안 · 304. 47플랫폼 3장",
       "tags": [
         "만든 이미지",
-        "AI 생성",
-        "2026",
-        "304. 47플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-030",
-      "section": "firefighters",
-      "title": "지도 보며 작전 짜는 소방관들 (2026)",
-      "image": "images/firefighters/firefighters-030.png",
-      "width": 720,
-      "height": 563,
-      "page": "https://kwonyujin119.github.io/test0/assets/47platform/img__hero-pc.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 304. 47플랫폼 3장",
-      "tags": [
-        "소방관",
         "AI 생성",
         "2026",
         "304. 47플랫폼"
@@ -2194,63 +1935,6 @@
         "디자인",
         "2026",
         "202. 소방계획의 수립"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-033",
-      "section": "firefighters",
-      "title": "드론 띄운 지휘관 뒷모습 (2026)",
-      "image": "images/firefighters/firefighters-033.jpg",
-      "width": 338,
-      "height": 800,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-ch1.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 113. 현장지휘관의 두 번째 눈, 드론 활용 전략 10장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "113. 현장지휘관의 두 번째 눈, 드론 활용 전략"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-034",
-      "section": "firefighters",
-      "title": "관제 화면 보는 소방관 (2026)",
-      "image": "images/firefighters/firefighters-034.jpg",
-      "width": 800,
-      "height": 438,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-ch3b.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 113. 현장지휘관의 두 번째 눈, 드론 활용 전략 30장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "113. 현장지휘관의 두 번째 눈, 드론 활용 전략"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "firefighters-035",
-      "section": "firefighters",
-      "title": "태블릿 든 지휘관과 드론 (2026)",
-      "image": "images/firefighters/firefighters-035.jpg",
-      "width": 587,
-      "height": 800,
-      "page": "https://kwonyujin119.github.io/test0/assets/drone2nd-ch4.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 113. 현장지휘관의 두 번째 눈, 드론 활용 전략 43장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "113. 현장지휘관의 두 번째 눈, 드론 활용 전략"
       ],
       "added": "2026-12-26"
     },
@@ -5370,25 +5054,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "firefighters-063",
-      "section": "firefighters",
-      "title": "지도 보는 소방관 셋 선화 (2026)",
-      "image": "images/firefighters/firefighters-063.png",
-      "width": 720,
-      "height": 563,
-      "page": "https://kwonyujin119.github.io/test0/assets/sc-hero.webp",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 302.SACHIL 지휘역량강화 플랫폼 1장",
-      "tags": [
-        "소방관",
-        "AI 생성",
-        "2026",
-        "302.SACHIL 지휘역량강화 플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
       "id": "made-209",
       "section": "made",
       "title": "SACHIL 첫 화면 육각 메뉴 (2026)",
@@ -5779,44 +5444,6 @@
       "author": "PRES 교안 자료(AI 생성 이미지)",
       "license": "자체 제작 · 교육용 자유 이용",
       "source": "PRES 교안 · 302.SACHIL 지휘역량강화 플랫폼 8장",
-      "tags": [
-        "만든 이미지",
-        "AI 생성",
-        "2026",
-        "302.SACHIL 지휘역량강화 플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "made-229",
-      "section": "made",
-      "title": "장갑 낀 손의 태블릿 (2026)",
-      "image": "images/made/made-229.jpg",
-      "width": 800,
-      "height": 450,
-      "page": "https://kwonyujin119.github.io/test0/assets/sc302-bg-p3.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 302.SACHIL 지휘역량강화 플랫폼 13장",
-      "tags": [
-        "만든 이미지",
-        "AI 생성",
-        "2026",
-        "302.SACHIL 지휘역량강화 플랫폼"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "made-230",
-      "section": "made",
-      "title": "어두운 회의실 스크린 (2026)",
-      "image": "images/made/made-230.jpg",
-      "width": 800,
-      "height": 450,
-      "page": "https://kwonyujin119.github.io/test0/assets/sc302-bg-p4.jpg",
-      "author": "PRES 교안 자료(AI 생성 이미지)",
-      "license": "자체 제작 · 교육용 자유 이용",
-      "source": "PRES 교안 · 302.SACHIL 지휘역량강화 플랫폼 28장",
       "tags": [
         "만든 이미지",
         "AI 생성",
