@@ -6,7 +6,7 @@
     return n;
   };
 
-  const VIEWS = ['trucks', 'firefighters', 'symbols', 'fx', 'links'];
+  const VIEWS = ['trucks', 'firefighters', 'symbols', 'made', 'fx', 'links'];
   const LINK_VIEWS = ['fx', 'links'];
   const state = { view: VIEWS[0], q: '', cat: '', tag: '' };
   let links = { categories: [], items: [] };

@@ -9,6 +9,8 @@
     "인터랙션",
     "셰이더",
     "에셋",
+    "UI",
+    "문서",
     "기타"
   ],
   "items": [
@@ -382,6 +384,1375 @@
       ],
       "summary": "CC0 라이선스의 HDRI·텍스처·3D 모델 라이브러리. 출처 표기 없이 사용 가능.",
       "added": "2026-12-24"
+    },
+    {
+      "id": "pres-fx-case18",
+      "title": "화재 현장 — 불 · 연기 · 물 (스프링클러 비교)",
+      "url": "https://kwonyujin119.github.io/test0/fx/case18.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「화재 현장 — 불 · 연기 · 물 (스프링클러 비교)」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-cmd-intro-stats",
+      "title": "인천 화재 통계 2020~2025",
+      "url": "https://kwonyujin119.github.io/test0/fx/cmd-intro/stats.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「인천 화재 통계 2020~2025」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-cpr-cover",
+      "title": "응급처치 표지 — 3D 심장",
+      "url": "https://kwonyujin119.github.io/test0/fx/cpr-cover.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「응급처치 표지 — 3D 심장」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-cpr-cover2",
+      "title": "응급처치 표지 (밝은 판)",
+      "url": "https://kwonyujin119.github.io/test0/fx/cpr-cover2.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「응급처치 표지 (밝은 판)」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-cpr-fx",
+      "title": "응급처치 효과",
+      "url": "https://kwonyujin119.github.io/test0/fx/cpr-fx.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「응급처치 효과」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-cpr-fx2",
+      "title": "응급처치 실습 화면 (밝은 판)",
+      "url": "https://kwonyujin119.github.io/test0/fx/cpr-fx2.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「응급처치 실습 화면 (밝은 판)」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-eval-flow",
+      "title": "과정평가 순환 흐름",
+      "url": "https://kwonyujin119.github.io/test0/fx/eval-flow.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「과정평가 순환 흐름」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-eval-flow2",
+      "title": "과정평가 진행 흐름",
+      "url": "https://kwonyujin119.github.io/test0/fx/eval-flow2.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「과정평가 진행 흐름」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-particle-image",
+      "title": "사진 → 빛 알갱이",
+      "url": "https://kwonyujin119.github.io/test0/fx/particle-image.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「사진 → 빛 알갱이」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-particle-tree",
+      "title": "3D 파티클 나무",
+      "url": "https://kwonyujin119.github.io/test0/fx/particle-tree.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「3D 파티클 나무」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-photo-fx",
+      "title": "사진에 생명 넣기",
+      "url": "https://kwonyujin119.github.io/test0/fx/photo-fx.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「사진에 생명 넣기」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-profile-truck-truck",
+      "title": "펌프차(인천) 3D",
+      "url": "https://kwonyujin119.github.io/test0/fx/profile-truck/truck.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "인천 펌프차를 3D로 돌려 보는 효과 페이지. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-scene3d",
+      "title": "라이브 3D 배경",
+      "url": "https://kwonyujin119.github.io/test0/fx/scene3d.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「라이브 3D 배경」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-fx-water-photo",
+      "title": "물속 사진 효과",
+      "url": "https://kwonyujin119.github.io/test0/fx/water-photo.html",
+      "category": "인터랙션",
+      "tags": [
+        "PRES",
+        "교안 효과",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에 넣어 쓰는 효과 페이지 「물속 사진 효과」. 교안 장에 embed 로 넣어 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-command-index",
+      "title": "현장지휘 롤플레잉",
+      "url": "https://kwonyujin119.github.io/test0/sim/command/index.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「현장지휘 롤플레잉」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-field-command-b6",
+      "title": "현장지휘 훈련 심화편 · 지휘역량강화센터",
+      "url": "https://kwonyujin119.github.io/test0/sim/field-command/b6.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「현장지휘 훈련 심화편 · 지휘역량강화센터」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-field-command-basic",
+      "title": "현장지휘 훈련 기본편 · 지휘역량강화센터",
+      "url": "https://kwonyujin119.github.io/test0/sim/field-command/basic.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「현장지휘 훈련 기본편 · 지휘역량강화센터」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-field-command-opening",
+      "title": "현장 지휘 훈련 — 예고 영상",
+      "url": "https://kwonyujin119.github.io/test0/sim/field-command/opening.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「현장 지휘 훈련 — 예고 영상」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-scene3d-enroute",
+      "title": "출동 중 · 실감 장면",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/enroute.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「출동 중 · 실감 장면」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-scene3d-index",
+      "title": "3D 현장 · 5층 상가 3층 화재",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/index.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「3D 현장 · 5층 상가 3층 화재」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-scene3d-meeting",
+      "title": "상황판단회의 · 실감 장면",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/meeting.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「상황판단회의 · 실감 장면」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-sim-scene3d-real",
+      "title": "현장 도착 · 3D 실감 장면",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "시뮬레이션"
+      ],
+      "summary": "지휘역량강화 교육용 3D·실감 장면 「현장 도착 · 3D 실감 장면」. 305 워게임·롤플레잉 교안에서 쓴다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-dash-thumb",
+      "title": "대시보드 UI 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/dash/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "대시보드 UI"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「대시보드 UI」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-design-thumb",
+      "title": "혁신 디자인 기법 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/design/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "혁신 디자인 기법"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「혁신 디자인 기법」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-innov-thumb",
+      "title": "혁신 UI 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/innov/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "혁신 UI"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「혁신 UI」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-innov2-thumb",
+      "title": "혁신 UI 2 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/innov2/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "혁신 UI 2"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「혁신 UI 2」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-sites-thumb",
+      "title": "3D·인터랙티브 사이트 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/sites/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "3D·인터랙티브 사이트"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「3D·인터랙티브 사이트」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-threeui-ember-storm",
+      "title": "ThreeUI · EmberStorm",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/threeui/ember-storm.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "ThreeUI",
+        "three.js",
+        "라이브 데모"
+      ],
+      "summary": "ThreeUI 계열 3D 효과 「EmberStorm」를 PRES 교안용으로 옮긴 라이브 견본(001번 교안).",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-threeui-performance-gauges",
+      "title": "ThreeUI · PerformanceGauges",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/threeui/performance-gauges.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "ThreeUI",
+        "three.js",
+        "라이브 데모"
+      ],
+      "summary": "ThreeUI 계열 3D 효과 「PerformanceGauges」를 PRES 교안용으로 옮긴 라이브 견본(001번 교안).",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-threeui-topo-field",
+      "title": "ThreeUI · TopoField",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/threeui/topo-field.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "ThreeUI",
+        "three.js",
+        "라이브 데모"
+      ],
+      "summary": "ThreeUI 계열 3D 효과 「TopoField」를 PRES 교안용으로 옮긴 라이브 견본(001번 교안).",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-threeui-topology-field",
+      "title": "ThreeUI · TopologyField",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/threeui/topology-field.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "ThreeUI",
+        "three.js",
+        "라이브 데모"
+      ],
+      "summary": "ThreeUI 계열 3D 효과 「TopologyField」를 PRES 교안용으로 옮긴 라이브 견본(001번 교안).",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-threeui-uplink-loader",
+      "title": "ThreeUI · UplinkLoader",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/threeui/uplink-loader.html",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "ThreeUI",
+        "three.js",
+        "라이브 데모"
+      ],
+      "summary": "ThreeUI 계열 3D 효과 「UplinkLoader」를 PRES 교안용으로 옮긴 라이브 견본(001번 교안).",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-animated-beam",
+      "title": "애니메이티드 빔",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/animated-beam.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「애니메이티드 빔」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-aurora",
+      "title": "오로라 배경",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/aurora.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「오로라 배경」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-bento-grid",
+      "title": "벤토 그리드",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/bento-grid.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「벤토 그리드」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-border-beam",
+      "title": "보더 빔",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/border-beam.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「보더 빔」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-dock",
+      "title": "독 확대",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/dock.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「독 확대」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-liquid-glass",
+      "title": "리퀴드 글래스",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/liquid-glass.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「리퀴드 글래스」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-marquee",
+      "title": "마퀴",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/marquee.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「마퀴」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-number-ticker",
+      "title": "넘버 티커",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/number-ticker.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「넘버 티커」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-shimmer-text",
+      "title": "쉬머 텍스트",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/shimmer-text.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「쉬머 텍스트」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend-text-scramble",
+      "title": "텍스트 스크램블",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend/text-scramble.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「텍스트 스크램블」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-animated-list",
+      "title": "애니메이티드 리스트",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/animated-list.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「애니메이티드 리스트」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-annotation",
+      "title": "주석 콜아웃",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/annotation.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「주석 콜아웃」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-card-fan",
+      "title": "부채꼴 카드",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/card-fan.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「부채꼴 카드」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-card-swap",
+      "title": "카드 넘기기 (스택)",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/card-swap.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「카드 넘기기 (스택)」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-carousel-3d",
+      "title": "3D 회전 캐러셀",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/carousel-3d.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「3D 회전 캐러셀」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-chat-stream",
+      "title": "채팅 스트림",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/chat-stream.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「채팅 스트림」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-circular-progress",
+      "title": "원형 진행률",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/circular-progress.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「원형 진행률」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-circular-text",
+      "title": "원형 회전 글자",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/circular-text.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「원형 회전 글자」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-confetti",
+      "title": "축포",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/confetti.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「축포」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-donut-chart",
+      "title": "도넛 차트",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/donut-chart.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「도넛 차트」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-flip-card",
+      "title": "뒤집기 카드",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/flip-card.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「뒤집기 카드」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-flip-clock",
+      "title": "넘김 시계",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/flip-clock.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「넘김 시계」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-grid-glow",
+      "title": "격자 점등 배경",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/grid-glow.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「격자 점등 배경」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-heatmap",
+      "title": "히트맵",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/heatmap.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「히트맵」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-highlighter",
+      "title": "형광펜 강조",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/highlighter.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「형광펜 강조」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-live-chart",
+      "title": "실시간 선 그래프",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/live-chart.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「실시간 선 그래프」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-map-pulse",
+      "title": "지도 맥박 핀",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/map-pulse.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「지도 맥박 핀」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-meteors",
+      "title": "유성 배경",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/meteors.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「유성 배경」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-orbiting-circles",
+      "title": "궤도 아이콘",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/orbiting-circles.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「궤도 아이콘」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-pixel-transition",
+      "title": "픽셀 전환",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/pixel-transition.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「픽셀 전환」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-radar-sweep",
+      "title": "레이더 스캔",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/radar-sweep.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「레이더 스캔」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-retro-grid",
+      "title": "레트로 원근 격자",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/retro-grid.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「레트로 원근 격자」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-ripple",
+      "title": "파동 (리플)",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/ripple.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「파동 (리플)」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-rotating-text",
+      "title": "회전 단어",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/rotating-text.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「회전 단어」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-sparkles-text",
+      "title": "반짝이 글자",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/sparkles-text.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「반짝이 글자」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-spotlight-card",
+      "title": "스포트라이트 카드",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/spotlight-card.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「스포트라이트 카드」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-stepper",
+      "title": "단계 진행 표시",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/stepper.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「단계 진행 표시」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-terminal",
+      "title": "터미널",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/terminal.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「터미널」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-timeline-beam",
+      "title": "타임라인 빔",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/timeline-beam.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「타임라인 빔」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-trend2-waveform",
+      "title": "음성 파형",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/trend2/waveform.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "UI 컴포넌트",
+        "라이브 데모"
+      ],
+      "summary": "PRES 교안에서 만든 UI 효과 견본 「음성 파형」. 페이지를 열면 바로 움직임을 볼 수 있고, 소스 보기로 HTML·CSS·JS를 그대로 가져다 쓸 수 있다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-ui-ref-webapp-thumb",
+      "title": "웹·앱 UI 개념도 모음",
+      "url": "https://kwonyujin119.github.io/test0/ui-ref/webapp/thumb.html",
+      "category": "UI",
+      "tags": [
+        "PRES",
+        "개념도",
+        "웹·앱 UI"
+      ],
+      "summary": "PRES 레퍼런스 교안의 「웹·앱 UI」 장에 쓴 개념도 페이지. 각 UI 기법을 작은 그림으로 그려 한눈에 비교한다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-command",
+      "title": "실감 장면 · 지휘대 도착",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=command",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「지휘대 도착」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-hydrant",
+      "title": "실감 장면 · 소화전 연결",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=hydrant",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「소화전 연결」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-aerial",
+      "title": "실감 장면 · 굴절차 구조",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=aerial",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「굴절차 구조」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-drone",
+      "title": "실감 장면 · 드론 투입",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=drone",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「드론 투입」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-droneview",
+      "title": "실감 장면 · 드론 영상 판독",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=droneview",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「드론 영상 판독」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-dronerear",
+      "title": "실감 장면 · 드론 후면 영상",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=dronerear",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「드론 후면 영상」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-ev",
+      "title": "실감 장면 · 전기차 화재",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=ev",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「전기차 화재」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-search",
+      "title": "실감 장면 · 실내 검색",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=search",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「실내 검색」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-door",
+      "title": "실감 장면 · 방화문 진입",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=door",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「방화문 진입」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-collapse",
+      "title": "실감 장면 · 붕괴 위험",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=collapse",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「붕괴 위험」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-mayday",
+      "title": "실감 장면 · 메이데이",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=mayday",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「메이데이」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-rescued",
+      "title": "실감 장면 · 요구조자 구출",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=rescued",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「요구조자 구출」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-knockdown",
+      "title": "실감 장면 · 초진",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=knockdown",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「초진」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-real-done",
+      "title": "실감 장면 · 완진 새벽",
+      "url": "https://kwonyujin119.github.io/test0/sim/scene3d/real.html?s=done",
+      "category": "3D",
+      "tags": [
+        "PRES",
+        "현장지휘",
+        "실감 장면",
+        "워게임"
+      ],
+      "summary": "305 지휘 강화 워게임·롤플레잉의 「완진 새벽」 실감 장면(사진 위 3D 효과). 주소 끝 s= 값만 바꿔 장면을 고른다.",
+      "added": "2026-12-26",
+      "section": "fx"
+    },
+    {
+      "id": "pres-doc-fire-ref",
+      "title": "소방 레퍼런스 기준 (복장·헬멧·계급·심벌)",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/fire-ref.md",
+      "category": "이미지",
+      "tags": [
+        "PRES",
+        "복장 기준",
+        "헬멧",
+        "프롬프트"
+      ],
+      "summary": "그림 속 소방 복장·헬멧 색·심벌 사용 기준과 영어 프롬프트 기본 문장. 소방 장면 그림을 만들기 전에 먼저 읽는다.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-pt-technique",
+      "title": "PT 기법 레퍼런스",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/PT-기법-레퍼런스.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "PT",
+        "발표 기법"
+      ],
+      "summary": "PRES 교안 발표에 쓰는 PT 기법 모음과 쓰는 때·쓰지 않는 때.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-pt-design-2026",
+      "title": "PT 디자인 레퍼런스 2026",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/PT-디자인-레퍼런스-2026.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "PT",
+        "디자인"
+      ],
+      "summary": "2026년 PT 디자인 경향과 PRES 교안에 옮긴 디자인 기준.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-pt-visual-fx",
+      "title": "PT 시각효과 레퍼런스",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/PT-시각효과-레퍼런스.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "PT",
+        "시각효과"
+      ],
+      "summary": "PRES 교안의 시각효과(전환·3D·파티클 등) 목록과 구현 위치.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-ui-motion",
+      "title": "DPV UI 모션 기준",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/dpv-ui-motion.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "UI",
+        "모션"
+      ],
+      "summary": "DPV 앱 화면의 움직임(전환·피드백·로딩) 기준.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-47ai",
+      "title": "47 AI 캐릭터 기준",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/47-ai.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "캐릭터",
+        "47 AI"
+      ],
+      "summary": "SACHIL:47 앱 캐릭터 47 AI의 디자인 규칙과 기준 그림.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-41ai",
+      "title": "41 AI 캐릭터 기준",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/41-ai.md",
+      "category": "문서",
+      "tags": [
+        "PRES",
+        "캐릭터",
+        "41 AI"
+      ],
+      "summary": "검정 교관복 캐릭터 41 AI의 디자인 규칙·최신 시안·만드는 방법. 47 AI와 다른 캐릭터.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-vehicles",
+      "title": "소방차 그림 기준",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/vehicles.md",
+      "category": "이미지",
+      "tags": [
+        "PRES",
+        "소방차",
+        "프롬프트"
+      ],
+      "summary": "PRES 교안 소방차 그림의 차종·도색 기준.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-image-prompt-guide",
+      "title": "이미지 프롬프트 작성 가이드",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/tools/image-prompting/GUIDE.md",
+      "category": "이미지",
+      "tags": [
+        "PRES",
+        "프롬프트",
+        "GPT",
+        "Gemini"
+      ],
+      "summary": "GPT·Gemini 이미지 프롬프트를 쓸 때 따르는 순서와 금지 규칙.",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pres-doc-agents",
+      "title": "PRES 에이전트 구성",
+      "url": "https://github.com/kwonyujin119/test0/blob/main/docs/agents.md",
+      "category": "개발",
+      "tags": [
+        "PRES",
+        "Claude",
+        "에이전트"
+      ],
+      "summary": "기법 수집·디자인 레퍼런스·활용·검토·견제·판사·감사관·최종 결정 8개 에이전트의 역할과 순서.",
+      "added": "2026-12-26"
     }
   ]
 }

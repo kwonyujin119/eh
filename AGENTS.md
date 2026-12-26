@@ -3,14 +3,14 @@
 이 저장소는 레퍼런스 데이터 허브다. 원본 데이터는 두 파일이다.
 
 - `data/references.json`: 링크 레퍼런스 (메뉴 `3D·효과`, `링크`)
-- `data/gallery.json`: 이미지 레퍼런스 (메뉴 `소방차`, `소방관`, `심벌`)
+- `data/gallery.json`: 이미지 레퍼런스 (메뉴 `소방차`, `소방관`, `심벌`, `만든 이미지`)
 
 ## 읽기
 
 - 두 파일 모두 `items` 배열이 본문이다.
 - 배포 주소에서는 `<사이트>/data/<파일명>` 으로 바로 받을 수 있다.
 - 웹 화면의 상태는 URL 해시에 들어간다: `#view=fx&q=검색어&cat=3D&tag=react`
-  - `view`: `trucks`(기본) · `firefighters` · `symbols` · `fx` · `links`
+  - `view`: `trucks`(기본) · `firefighters` · `symbols` · `made` · `fx` · `links`
 
 ## 링크 추가·수정 (`data/references.json`)
 
@@ -30,7 +30,7 @@
 
 ## 이미지 올리기 (`data/gallery.json`)
 
-메뉴 `소방차`·`소방관`·`심벌`은 이 파일의 `section` 값(`trucks`·`firefighters`·`symbols`)으로 채워진다. 지금은 모두 비어 있다.
+메뉴 `소방차`·`소방관`·`심벌`·`만든 이미지`는 이 파일의 `section` 값(`trucks`·`firefighters`·`symbols`·`made`)으로 채워진다. `made` 는 PRES 교안에서 직접 만든 그림(AI 생성 장면 · UI · 3D 렌더) 가운데 소방차 · 소방관이 주인공이 아닌 것이다.
 
 1. 이미지를 내려받는다. 긴 변 1200px 이하, 1MB 이하, 형식은 jpg·png·webp·svg.
 2. 등록 명령을 실행한다. 파일 복사와 id 부여, JSON 추가를 한 번에 한다.
@@ -53,7 +53,7 @@
 | 필드 | 필수 | 규칙 |
 |---|---|---|
 | `id` | O | 소문자·숫자·하이픈, 두 데이터 파일 전체에서 유일 |
-| `section` | O | `trucks`, `firefighters`, `symbols` 중 하나 |
+| `section` | O | `trucks`, `firefighters`, `symbols`, `made` 중 하나 |
 | `title` | O | 무엇이 찍혔는지. 촬영 연도를 알면 괄호로 적는다 |
 | `image` | O | `images/`로 시작하는 저장소 내 상대경로 |
 | `page` | O | 원본 출처 페이지 주소 |
