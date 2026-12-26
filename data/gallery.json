@@ -7203,6 +7203,258 @@
         "008. 소방 레퍼런스"
       ],
       "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-074",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · cover · 공장 화재를 바라보며 무전하는 현장지휘관 뒷모습 (2026)",
+      "image": "images/firefighters/firefighters-074.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:cover",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-075",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · ch1 · 불탄 공장 안에서 줄자로 재며 조사하는 대원 두 명 (2026)",
+      "image": "images/firefighters/firefighters-075.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:ch1",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "trucks-017",
+      "section": "trucks",
+      "title": "1002 현장지휘관-인트로 · ch2 · 밤 항만 도시 고가도로를 달리는 소방차 세 대 (2026)",
+      "image": "images/trucks/trucks-017.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:ch2",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-076",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · ch3 · 화면 탁자에 둘러앉아 훈련하는 지휘관들 (2026)",
+      "image": "images/firefighters/firefighters-076.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:ch3",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-077",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t1 · 출동 중 차 안의 무전기와 건물 도면 태블릿 (2026)",
+      "image": "images/firefighters/firefighters-077.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t1",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-078",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t2 · 불탄 창고에서 잔불을 정리하는 대원 두 명 (2026)",
+      "image": "images/firefighters/firefighters-078.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t2",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-079",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t3 · 벽에 금이 간 벽돌 건물과 통제선 밖 대원 (2026)",
+      "image": "images/firefighters/firefighters-079.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t3",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-080",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t4 · 관계자에게 상황을 듣는 현장지휘관 (2026)",
+      "image": "images/firefighters/firefighters-080.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t4",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-081",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t5 · 출입문 앞 송풍기와 압력계를 보는 대원 (2026)",
+      "image": "images/firefighters/firefighters-081.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t5",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "firefighters-082",
+      "section": "firefighters",
+      "title": "1002 현장지휘관-인트로 · t6 · 야간 화재 현장에서 상황판을 보는 현장지휘관 (2026)",
+      "image": "images/firefighters/firefighters-082.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:t6",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "trucks-018",
+      "section": "trucks",
+      "title": "1002 현장지휘관-인트로 · bg1 · 밝은 차고와 소방차 배경 (2026)",
+      "image": "images/trucks/trucks-018.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:bg1",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "trucks-019",
+      "section": "trucks",
+      "title": "1002 현장지휘관-인트로 · bg2 · 바다와 항만 도시 배경 (2026)",
+      "image": "images/trucks/trucks-019.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:bg2",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "trucks-020",
+      "section": "trucks",
+      "title": "1002 현장지휘관-인트로 · bg3 · 밝은 교육장 배경 (2026)",
+      "image": "images/trucks/trucks-020.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:bg3",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "trucks-021",
+      "section": "trucks",
+      "title": "1002 현장지휘관-인트로 · bg4 · 해 뜰 무렵 소방서와 소방차 배경 (2026)",
+      "image": "images/trucks/trucks-021.jpg",
+      "page": "https://kwonyujin119.github.io/test0/",
+      "author": "PRES 교안 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "1002",
+        "현장지휘관-인트로",
+        "slot:bg4",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-26"
     }
   ]
 }
