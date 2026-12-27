@@ -10,7 +10,7 @@
     "trucks": 21,
     "firefighters": 65,
     "made": 269,
-    "symbols": 22
+    "symbols": 24
   },
   "items": [
     {
@@ -7468,6 +7468,7 @@
     },
     {
       "id": "symbols-023",
+      "no": 23,
       "section": "symbols",
       "title": "인천소방학교 심벌+글자 결합 로고(가로형)",
       "image": "images/symbols/symbols-023.png",
@@ -7487,6 +7488,7 @@
     },
     {
       "id": "symbols-024",
+      "no": 24,
       "section": "symbols",
       "title": "지휘역량강화센터 심벌+글자 결합 로고(가로형)",
       "image": "images/symbols/symbols-024.png",
