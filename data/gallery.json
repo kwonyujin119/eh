@@ -7,7 +7,7 @@
     "made": "만든 이미지"
   },
   "lastNo": {
-    "trucks": 21,
+    "trucks": 24,
     "firefighters": 65,
     "made": 269,
     "symbols": 24
@@ -7503,6 +7503,69 @@
         "로고",
         "지휘역량강화센터",
         "심벌+글자"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "trucks-022",
+      "no": 22,
+      "section": "trucks",
+      "title": "펌프차(인천) 3D 모델 · OBJ · FBX 내려받기 (2026)",
+      "image": "images/trucks/trucks-022.jpg",
+      "page": "https://kwonyujin119.github.io/eh/models/pumper-incheon/",
+      "author": "PRES 교안 자료(직접 제작)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "인천소방",
+        "펌프차",
+        "3D 모델",
+        "FBX",
+        "OBJ",
+        "3D 렌더",
+        "2026"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "trucks-023",
+      "no": 23,
+      "section": "trucks",
+      "title": "지휘차(인천) 3D 모델 · OBJ · FBX 내려받기 (2026)",
+      "image": "images/trucks/trucks-023.jpg",
+      "page": "https://kwonyujin119.github.io/eh/models/command-incheon/",
+      "author": "PRES 교안 자료(직접 제작)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "인천소방",
+        "지휘차",
+        "3D 모델",
+        "FBX",
+        "OBJ",
+        "3D 렌더",
+        "2026"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "trucks-024",
+      "no": 24,
+      "section": "trucks",
+      "title": "구급차(인천) 3D 모델 · OBJ · FBX 내려받기 (2026)",
+      "image": "images/trucks/trucks-024.jpg",
+      "page": "https://kwonyujin119.github.io/eh/models/ambulance-incheon/",
+      "author": "PRES 교안 자료(직접 제작)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "source": "PRES 교안",
+      "tags": [
+        "인천소방",
+        "구급차",
+        "3D 모델",
+        "FBX",
+        "OBJ",
+        "3D 렌더",
+        "2026"
       ],
       "added": "2026-12-27"
     }

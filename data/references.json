@@ -1881,63 +1881,6 @@
       ],
       "summary": "기법 수집·디자인 레퍼런스·활용·검토·견제·판사·감사관·최종 결정 8개 에이전트의 역할과 순서.",
       "added": "2026-12-26"
-    },
-    {
-      "id": "model-pumper-incheon",
-      "no": 98,
-      "section": "fx",
-      "title": "펌프차(인천) 3D 모델 · OBJ · FBX",
-      "url": "https://kwonyujin119.github.io/eh/models/pumper-incheon/",
-      "category": "에셋",
-      "tags": [
-        "인천소방",
-        "소방차",
-        "펌프차",
-        "3d모델",
-        "fbx",
-        "obj",
-        "자체 제작"
-      ],
-      "summary": "인천소방 도색 펌프차의 자체 제작 3D 모델. 화면에서 돌려 보고 OBJ(m) · FBX(cm) 묶음을 텍스처와 함께 내려받는다. 길이 약 784cm, 폭 약 334cm(사이드미러 포함), 높이 약 358cm. 차체는 빨간색 원본 도색.",
-      "added": "2026-12-27"
-    },
-    {
-      "id": "model-command-incheon",
-      "no": 99,
-      "section": "fx",
-      "title": "지휘차(인천) 3D 모델 · OBJ · FBX",
-      "url": "https://kwonyujin119.github.io/eh/models/command-incheon/",
-      "category": "에셋",
-      "tags": [
-        "인천소방",
-        "소방차",
-        "지휘차",
-        "3d모델",
-        "fbx",
-        "obj",
-        "자체 제작"
-      ],
-      "summary": "인천소방 도색 지휘차의 자체 제작 3D 모델. 화면에서 돌려 보고 OBJ(m) · FBX(cm) 묶음을 텍스처와 함께 내려받는다. 길이 약 618cm, 폭 약 245cm, 높이 약 310cm.",
-      "added": "2026-12-27"
-    },
-    {
-      "id": "model-ambulance-incheon",
-      "no": 100,
-      "section": "fx",
-      "title": "구급차(인천) 3D 모델 · OBJ · FBX",
-      "url": "https://kwonyujin119.github.io/eh/models/ambulance-incheon/",
-      "category": "에셋",
-      "tags": [
-        "인천소방",
-        "소방차",
-        "구급차",
-        "3d모델",
-        "fbx",
-        "obj",
-        "자체 제작"
-      ],
-      "summary": "인천소방 도색 구급차의 자체 제작 3D 모델. 화면에서 돌려 보고 OBJ(m) · FBX(cm) 묶음을 텍스처와 함께 내려받는다. 길이 약 523cm, 폭 약 247cm, 높이 약 251cm.",
-      "added": "2026-12-27"
     }
   ]
 }
