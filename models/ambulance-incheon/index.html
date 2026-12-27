@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구급차(인천) 3D 모델 · Everything Hub</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f7f9; --fg:#16181d; --mut:#5c6370; --card:#fff; --line:#dfe3e8; --acc:#d9480f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12141a; --fg:#eef0f3; --mut:#9aa3b0; --card:#1b1e26; --line:#2c313c; --acc:#ff8a4c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif; line-height:1.6; }
+  main { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; }
+  a { color: var(--acc); }
+  .back { font-size:14px; text-decoration:none; }
+  h1 { font-size: 26px; margin: 10px 0 4px; }
+  .sub { color: var(--mut); margin: 0 0 16px; }
+  .view { width:100%; aspect-ratio: 16/10; min-height: 300px; border:1px solid var(--line); border-radius:12px; background:#161a28; display:block; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:10px; background:var(--acc); color:#fff; font-weight:700; text-decoration:none; }
+  .btn.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin-top:14px; }
+  .card h2 { font-size:16px; margin:0 0 6px; }
+  .card ul { margin:0; padding-left:18px; }
+  .card li { margin:3px 0; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../../#view=fx">← Everything Hub</a>
+  <h1>구급차(인천) 3D 모델</h1>
+  <p class="sub">인천소방 도색의 구급차 3D 모델입니다. 아래 화면에서 돌려 보고, OBJ 또는 FBX 묶음을 내려받아 쓸 수 있습니다.</p>
+  <iframe class="view" src="viewer.html" title="구급차(인천) 3D 보기" loading="lazy"></iframe>
+  <div class="row">
+    <a class="btn" href="ambulance-incheon-fbx.zip" download>FBX 내려받기 (4.6MB)</a>
+    <a class="btn" href="ambulance-incheon-obj.zip" download>OBJ 내려받기 (4.7MB)</a>
+    <a class="btn ghost" href="viewer.html">3D 보기 크게 열기</a>
+  </div>
+  <div class="card">
+    <h2>파일 정보</h2>
+    <ul>
+      <li>크기: 길이 약 523cm · 폭 약 247cm · 높이 약 251cm</li>
+      <li>좌표: 위 = +Y, 차 앞 = +Z, 바닥 = 0, 차 중심이 원점</li>
+      <li>단위: FBX는 cm, OBJ는 m</li>
+      <li>텍스처(PNG)는 모델 파일과 같은 폴더에 두어야 붙습니다.</li>
+      <li>FBX는 OBJ에서 변환한 바이너리 FBX 7.5입니다. 웹용 FBX 읽기 도구(three.js)에서만 열어 확인했습니다.</li>
+      <li>경광등 점멸 · 바퀴 회전 같은 움직임과 도장 광택은 파일에 들어 있지 않습니다.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>출처와 이용</h2>
+    <ul>
+      <li>PRES 교안 자료(직접 제작)</li>
+      <li>자체 제작 · 교육용 자유 이용</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>
