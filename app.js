@@ -39,9 +39,21 @@
     } catch { return null; }
   };
   const words = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const hit = (parts) => {
+  const hit = (parts, code = '') => {
     const hay = parts.filter(Boolean).join(' ').toLowerCase();
-    return words().every((w) => hay.includes(w));
+    return words().every((w) => (/^\d+-\d+$/.test(w) ? w === code : hay.includes(w)));
+  };
+  /* 번호: <탭 번호>-<탭 안 번호>. 탭 번호는 메뉴의 data-no, 탭 안 번호는 데이터의 no */
+  const TAB_NO = Object.fromEntries([...document.querySelectorAll('#nav a')].map((x) => [x.dataset.view, x.dataset.no]));
+  const codeOf = (it) => (it.no ? `${TAB_NO[it.section || 'links']}-${it.no}` : '');
+  const codeChip = (it) => {
+    const code = codeOf(it);
+    const b = el('button', { type: 'button', className: 'code', textContent: code, title: '번호 복사' });
+    b.onclick = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      navigator.clipboard?.writeText(code).then(() => { b.textContent = '복사됨'; setTimeout(() => { b.textContent = code; }, 900); });
+    };
+    return code ? b : '';
   };
 
   /* ---------- 메뉴 ---------- */
@@ -248,14 +260,14 @@
   const linkMatches = (it) => {
     if (state.cat && it.category !== state.cat) return false;
     if (state.tag && !(it.tags || []).includes(state.tag)) return false;
-    return hit([it.title, it.summary, it.url, it.category, ...(it.tags || [])]);
+    return hit([it.title, it.summary, it.url, it.category, ...(it.tags || [])], codeOf(it));
   };
   const renderLink = (it) => {
     const url = safeUrl(it.url);
     const title = url
       ? el('a', { href: url.href, target: '_blank', rel: 'noopener noreferrer', textContent: it.title })
       : document.createTextNode(it.title);
-    const h2 = el('h2', {}, title);
+    const h2 = el('h2', {}, codeChip(it), title);
     if (url) h2.append(el('span', { className: 'host', textContent: url.hostname.replace(/^www\./, '') }));
     const meta = el('div', { className: 'meta' }, el('span', { className: 'cat', textContent: it.category }));
     for (const t of it.tags || []) {
@@ -286,7 +298,7 @@
       ? el('a', { href: lic.href, target: '_blank', rel: 'noopener noreferrer license', textContent: it.license })
       : (it.license || ''));
     return el('li', { className: 'card', id: it.id },
-      frame, el('div', { className: 'cap' }, el('strong', { textContent: it.title }), credit));
+      frame, el('div', { className: 'cap' }, el('strong', {}, codeChip(it), it.title), credit));
   };
 
   const render = () => {
@@ -327,7 +339,7 @@
       total = all.length; shown = items.length;
     } else {
       const all = gallery.filter((g) => g.section === state.view);
-      const items = all.filter((g) => hit([g.title, g.author, g.license, ...(g.tags || [])]));
+      const items = all.filter((g) => hit([g.title, g.author, g.license, ...(g.tags || [])], codeOf(g)));
       grid.replaceChildren(...items.map(renderCard));
       total = all.length; shown = items.length;
     }
@@ -387,8 +399,8 @@
   Promise.all([load('data/references.json'), load('data/gallery.json')])
     .then(([l, g]) => {
       links = { categories: l.categories || [], items: l.items || [] };
-      links.items.sort((a, b) => (b.updated || b.added || '').localeCompare(a.updated || a.added || '') || a.title.localeCompare(b.title, 'ko'));
-      gallery = g.items || [];
+      links.items.sort((x, y) => (x.no || 1e9) - (y.no || 1e9));
+      gallery = (g.items || []).slice().sort((x, y) => (x.no || 1e9) - (y.no || 1e9));
       render();
       loadChat();
       document.fonts?.ready.then(() => movePill(activeTab()));

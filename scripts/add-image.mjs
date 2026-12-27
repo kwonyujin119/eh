@@ -32,8 +32,14 @@ const rel = `images/${args.section}/${id}${ext}`;
 mkdirSync(new URL(`images/${args.section}/`, root), { recursive: true });
 copyFileSync(args.file, new URL(rel, root));
 
+gallery.lastNo ??= {};
+const no = Math.max(gallery.lastNo[args.section] || 0, ...gallery.items.filter((it) => it.section === args.section).map((it) => it.no || 0)) + 1;
+gallery.lastNo[args.section] = no;
+const tabs = JSON.parse(readFileSync(new URL('data/tabs.json', root), 'utf8')).tabs;
+const code = `${tabs.find((t) => t.view === args.section)?.no ?? '?'}-${no}`;
+
 const item = {
-  id, section: args.section, title: args.title, image: rel,
+  id, no, section: args.section, title: args.title, image: rel,
   page: args.page, author: args.author, license: args.license,
 };
 if (args['license-url']) item.licenseUrl = args['license-url'];
@@ -41,6 +47,7 @@ if (args.source) item.source = args.source;
 if (args.tags) item.tags = args.tags.split(',').map((t) => t.trim()).filter(Boolean);
 item.added = new Date().toISOString().slice(0, 10);
 gallery.items.push(item);
-writeFileSync(galleryPath, `${JSON.stringify(gallery, null, 2)}\n`);
-console.log(`등록: ${id} → ${rel}`);
+const { items, ...head } = gallery;
+writeFileSync(galleryPath, `${JSON.stringify({ ...head, items }, null, 2)}\n`);
+console.log(`등록: ${code}번  ${id} → ${rel}`);
 console.log('다음: node scripts/validate.mjs 실행 후 커밋');

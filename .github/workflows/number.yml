@@ -1,0 +1,33 @@
+name: 레퍼런스 번호 붙이기
+# 번호 없이 올라온 레퍼런스에 자동으로 번호를 붙여 다시 커밋한다.
+on:
+  push:
+    branches: [main]
+    paths: ['data/gallery.json', 'data/references.json']
+permissions:
+  contents: write
+concurrency:
+  group: number
+  cancel-in-progress: false
+jobs:
+  number:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 번호 붙이기
+        run: |
+          node scripts/number.mjs
+          if git diff --quiet; then exit 0; fi
+          git config user.name "eh-number-bot"
+          git config user.email "eh-number-bot@users.noreply.github.com"
+          git commit -am "번호 자동 부여"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+            node scripts/number.mjs
+            git diff --quiet || git commit -am "번호 자동 부여"
+          done
+          exit 1

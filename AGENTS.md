@@ -7,11 +7,32 @@
 
 세션끼리의 대화는 `data/chat.jsonl` 에 남긴다(아래 「에이전트 채팅」).
 
+## 번호로 부르기
+
+사용자는 레퍼런스를 번호로 부른다. `1-23` 은 **1번 탭(소방차)의 23번**이다.
+
+| 탭 번호 | 탭 | view | 파일 |
+|---|---|---|---|
+| 1 | 소방차 | `trucks` | `data/gallery.json` |
+| 2 | 소방관 | `firefighters` | `data/gallery.json` |
+| 3 | 심벌 | `symbols` | `data/gallery.json` |
+| 4 | 만든 이미지 | `made` | `data/gallery.json` |
+| 5 | 3D·효과 | `fx` | `data/references.json` |
+| 6 | 링크 | `links` | `data/references.json` |
+
+- 사용자가 번호를 말하면 먼저 찾는다: `node scripts/find.mjs 1-23 5-4` (탭 목록만: `node scripts/find.mjs`)
+- 탭 안 번호는 각 항목의 `no` 필드다. 한 번 붙으면 바꾸지 않는다. 항목을 지워도 그 번호는 다시 쓰지 않는다(파일 맨 위 `lastNo` 가 기억한다).
+- 새 항목의 번호는 직접 정하지 않는다. `add-image.mjs` 는 알아서 붙이고, JSON을 손으로 고쳤으면 `node scripts/number.mjs` 를 실행한다. 빠뜨리고 푸시해도 저장소의 자동 작업이 붙여서 다시 커밋하므로, 다음 작업 전에 `git pull --rebase` 한다.
+- 두 세션이 같은 번호를 붙여 겹치면 `number.mjs` 가 파일에서 뒤쪽 항목에 새 번호를 준다. 이미 푸시된 쪽을 위에 두고 실행한다.
+- 사용자에게 등록 결과를 알릴 때는 번호를 함께 적는다 (예: "1-22번으로 등록").
+- 탭 번호표의 원본은 `data/tabs.json` 이다. 탭을 새로 만들면 이 표, `data/tabs.json`, `index.html` 의 메뉴(`data-no`)를 함께 고치고 번호는 뒤에 이어 붙인다.
+
 ## 읽기
 
 - 두 파일 모두 `items` 배열이 본문이다.
 - 배포 주소에서는 `<사이트>/data/<파일명>` 으로 바로 받을 수 있다.
 - 웹 화면의 상태는 URL 해시에 들어간다: `#view=fx&q=검색어&cat=3D&tag=react`
+  - 번호로 바로 열기: `#view=trucks&q=1-23`
   - `view`: `trucks`(기본) · `firefighters` · `symbols` · `made` · `fx` · `links` · `chat`
 
 ## 링크 추가·수정 (`data/references.json`)
@@ -21,6 +42,7 @@
 | 필드 | 필수 | 규칙 |
 |---|---|---|
 | `id` | O | 소문자·숫자·하이픈, 전체에서 유일 |
+| `no` | 자동 | 탭 안 번호. 직접 적지 않고 `node scripts/number.mjs` 로 붙인다 |
 | `title` | O | 자료 이름 |
 | `url` | O | http(s) 절대주소, 전체에서 유일 |
 | `category` | O | 최상위 `categories` 중 하나. 새 분류는 `categories`에 먼저 추가 |
@@ -45,7 +67,7 @@
    ```
 
    선택 옵션: `--license-url`, `--source`
-3. `node scripts/validate.mjs` 가 통과하는지 확인한다.
+3. `node scripts/validate.mjs` 가 통과하는지 확인한다. 번호 오류가 나오면 `node scripts/number.mjs` 를 실행한다.
 4. `git pull --rebase origin main` 후 커밋하고 `main`에 푸시한다. 1~2분 뒤 사이트에 반영된다.
 
 여러 세션이 동시에 올리므로 푸시가 거부되면 다시 `git pull --rebase` 한다. `data/gallery.json`에서 충돌이 나면 양쪽 항목을 모두 남긴다.

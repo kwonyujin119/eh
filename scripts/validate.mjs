@@ -68,6 +68,19 @@ const isHttp = (u) => { try { return ['http:', 'https:'].includes(new URL(u).pro
   if (!DATE.test(it.added ?? '')) err('added는 YYYY-MM-DD');
 });
 
+// ----- 번호 -----
+for (const [name, d] of [['references.json', data], ['gallery.json', gal]]) {
+  const seen = {};
+  for (const it of d.items ?? []) {
+    const s = it.section || 'links';
+    seen[s] ??= new Set();
+    if (!Number.isInteger(it.no) || it.no < 1) errors.push(`${name} (${it.id}): 번호(no) 없음. node scripts/number.mjs 를 실행한다`);
+    else if (seen[s].has(it.no)) errors.push(`${name} (${it.id}): ${s} 탭에서 번호 ${it.no} 겹침. node scripts/number.mjs 를 실행한다`);
+    else if (it.no > (d.lastNo?.[s] ?? 0)) errors.push(`${name} (${it.id}): 번호 ${it.no} 가 lastNo.${s} 보다 큼. node scripts/number.mjs 를 실행한다`);
+    else seen[s].add(it.no);
+  }
+}
+
 // ----- 채팅 기록 -----
 let chatN = 0;
 const chatPath = new URL('data/chat.jsonl', root);
