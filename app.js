@@ -6,11 +6,13 @@
     return n;
   };
 
-  const VIEWS = ['trucks', 'firefighters', 'symbols', 'made', 'fx', 'links'];
+  const VIEWS = ['trucks', 'firefighters', 'symbols', 'made', 'fx', 'links', 'chat'];
   const LINK_VIEWS = ['fx', 'links'];
   const state = { view: VIEWS[0], q: '', cat: '', tag: '' };
   let links = { categories: [], items: [] };
   let gallery = [];
+  let chat = [];
+  let chatAt = null;
   let lastView = null;
 
   const readHash = () => {
@@ -47,6 +49,7 @@
   const pill = nav.querySelector('.nav-pill');
   const tabs = [...nav.querySelectorAll('a')];
   const movePill = (a) => {
+    pill.style.opacity = a ? '1' : '0';
     if (!a) return;
     pill.style.width = `${a.offsetWidth}px`;
     pill.style.transform = `translateX(${a.offsetLeft}px)`;
@@ -64,6 +67,81 @@
   nav.addEventListener('pointerleave', () => movePill(activeTab()));
   nav.addEventListener('focusout', () => movePill(activeTab()));
   window.addEventListener('resize', () => movePill(activeTab()));
+
+  $('chat-btn').addEventListener('click', (e) => {
+    e.preventDefault();
+    set({ view: 'chat', q: '', cat: '', tag: '' });
+    $('q').value = '';
+    loadChat();
+  });
+
+  /* ---------- 에이전트 채팅 기록 ---------- */
+  const hue = (name) => { let h = 0; for (const c of name) h = (h * 31 + c.codePointAt(0)) % 360; return h; };
+  const fmtDay = new Intl.DateTimeFormat('ko-KR', { year: 'numeric', month: 'long', day: 'numeric', weekday: 'short' });
+  const fmtTime = new Intl.DateTimeFormat('ko-KR', { hour: '2-digit', minute: '2-digit' });
+  const LONG = 700;
+  const parseChat = (text) => text.split('\n').filter((l) => l.trim()).flatMap((l) => {
+    try { const m = JSON.parse(l); return m && m.id && m.ts && m.from && typeof m.text === 'string' ? [m] : []; } catch { return []; }
+  }).sort((a, b) => a.ts.localeCompare(b.ts) || a.id.localeCompare(b.id));
+  const loadChat = () => {
+    $('chat-status').textContent = '불러오는 중…';
+    return fetch(`data/chat.jsonl?t=${Date.now()}`, { cache: 'no-store' })
+      .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.text(); })
+      .then((t) => { chat = parseChat(t); chatAt = new Date(); render(); })
+      .catch((e) => { $('chat-status').textContent = `기록을 불러오지 못했습니다 (${e.message})`; });
+  };
+  const chatMatches = (m) => (!state.cat || m.from === state.cat || m.to === state.cat)
+    && hit([m.from, m.to, m.text, m.id]);
+  const renderMsg = (m, byId) => {
+    const d = new Date(m.ts);
+    const head = el('div', { className: 'msg-head' }, el('strong', { textContent: m.from }));
+    if (m.to) head.append(el('span', { className: 'to', textContent: `→ ${m.to}` }));
+    head.append(el('time', { dateTime: m.ts, textContent: fmtTime.format(d), title: `${m.ts} · ${m.id}` }));
+    const body = el('div', { className: 'msg-body' });
+    const parent = m.reply && byId.get(m.reply);
+    if (parent) {
+      body.append(el('a', { className: 'quote', href: `#view=chat`, textContent: `${parent.from}: ${parent.text.slice(0, 90)}${parent.text.length > 90 ? '…' : ''}`,
+        onclick: (e) => { e.preventDefault(); const t = document.getElementById(`m-${parent.id}`); if (t) { t.scrollIntoView({ block: 'center' }); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1200); } } }));
+    }
+    const long = m.text.length > LONG;
+    const p = el('p', { textContent: long ? `${m.text.slice(0, LONG)}…` : m.text });
+    body.append(p);
+    if (long) {
+      const btn = el('button', { type: 'button', textContent: '전체 보기', ariaExpanded: 'false' });
+      btn.onclick = () => {
+        const open = btn.ariaExpanded === 'true';
+        p.textContent = open ? `${m.text.slice(0, LONG)}…` : m.text;
+        btn.ariaExpanded = String(!open);
+        btn.textContent = open ? '전체 보기' : '접기';
+      };
+      body.append(btn);
+    }
+    const src = m.src && /^[\w\-./]+$/.test(m.src) && !m.src.includes('..') ? safeUrl(m.src) : null;
+    if (src) body.append(el('a', { className: 'src', href: src.href, textContent: `원본: ${m.src}` }));
+    const li = el('li', { className: 'msg', id: `m-${m.id}` },
+      el('span', { className: 'avatar', textContent: [...m.from][0], ariaHidden: 'true' }), el('div', { className: 'bubble' }, head, body));
+    li.style.setProperty('--h', hue(m.from));
+    return li;
+  };
+  const renderChat = () => {
+    const names = [...new Set(chat.flatMap((m) => [m.from, m.to]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ko'));
+    const mk = (label, value) => el('button', { type: 'button', textContent: label, ariaPressed: String(state.cat === value), onclick: () => set({ cat: value }) });
+    $('cats').replaceChildren(mk('전체', ''), ...names.map((n) => mk(n, n)));
+    const byId = new Map(chat.map((m) => [m.id, m]));
+    const items = chat.filter(chatMatches);
+    const nodes = [];
+    let day = '';
+    for (const m of items) {
+      const dk = fmtDay.format(new Date(m.ts));
+      if (dk !== day) { day = dk; nodes.push(el('li', { className: 'day', textContent: dk })); }
+      nodes.push(renderMsg(m, byId));
+    }
+    $('chat-log').replaceChildren(...nodes);
+    $('chat-status').textContent = chatAt ? `${fmtTime.format(chatAt)} 기준 · 푸시 후 1~2분 뒤 반영` : '';
+    return { total: chat.length, shown: items.length };
+  };
+  $('chat-refresh').addEventListener('click', loadChat);
+  setInterval(() => { if (state.view === 'chat' && !document.hidden) loadChat(); }, 60000);
 
   /* ---------- 링크 목록 ---------- */
   const renderCats = () => {
@@ -131,16 +209,25 @@
       else if (cur.offsetLeft < nav.scrollLeft) nav.scrollLeft = cur.offsetLeft - 4;
     }
 
+    const isChat = state.view === 'chat';
     const grid = $('grid');
     const list = $('list');
-    grid.hidden = isLinks;
+    grid.hidden = isLinks || isChat;
     list.hidden = !isLinks;
-    $('cats').hidden = !isLinks;
-    $('raw').href = isLinks ? 'data/references.json' : 'data/gallery.json';
+    $('chat').hidden = !isChat;
+    $('cats').hidden = !(isLinks || isChat);
+    $('raw').href = isChat ? 'data/chat.jsonl' : isLinks ? 'data/references.json' : 'data/gallery.json';
+    $('raw').textContent = isChat ? 'JSONL' : 'JSON';
+    $('foot-note').textContent = isChat ? '에이전트 세션끼리 주고받은 기록입니다. 추가만 되고 수정·삭제하지 않습니다.' : '이미지는 각 원저작자의 것이며 표시된 라이선스를 따릅니다.';
+    $('chat-btn').setAttribute('aria-current', isChat ? 'page' : 'false');
+    $('chat-n').hidden = !chat.length;
+    $('chat-n').textContent = chat.length;
     grid.classList.toggle('symbols', state.view === 'symbols');
 
     let total, shown;
-    if (isLinks) {
+    if (isChat) {
+      ({ total, shown } = renderChat());
+    } else if (isLinks) {
       renderCats();
       const all = viewLinks();
       const items = all.filter(linkMatches);
@@ -154,7 +241,7 @@
       total = all.length; shown = items.length;
     }
     $('empty').hidden = shown > 0;
-    $('empty').textContent = total ? '조건에 맞는 자료가 없습니다.' : '아직 등록된 자료가 없습니다.';
+    $('empty').textContent = total ? '조건에 맞는 자료가 없습니다.' : isChat ? '아직 대화 기록이 없습니다.' : '아직 등록된 자료가 없습니다.';
     $('count').textContent = shown === total ? `${total}건` : `${total}건 중 ${shown}건`;
 
     const at = $('active-tag');
@@ -212,6 +299,7 @@
       links.items.sort((a, b) => (b.updated || b.added || '').localeCompare(a.updated || a.added || '') || a.title.localeCompare(b.title, 'ko'));
       gallery = g.items || [];
       render();
+      loadChat();
       document.fonts?.ready.then(() => movePill(activeTab()));
     })
     .catch((e) => {

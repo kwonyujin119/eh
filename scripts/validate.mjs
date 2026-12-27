@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// data/references.json, data/gallery.json 검증. 의존성 없음. 실패 시 종료코드 1.
+// data/references.json, data/gallery.json, data/chat.jsonl 검증. 의존성 없음. 실패 시 종료코드 1.
 import { readFileSync, existsSync, statSync } from 'node:fs';
 
 const path = new URL('../data/references.json', import.meta.url);
@@ -68,9 +68,33 @@ const isHttp = (u) => { try { return ['http:', 'https:'].includes(new URL(u).pro
   if (!DATE.test(it.added ?? '')) err('added는 YYYY-MM-DD');
 });
 
+// ----- 채팅 기록 -----
+let chatN = 0;
+const chatPath = new URL('data/chat.jsonl', root);
+if (existsSync(chatPath)) {
+  const chatIds = new Set();
+  const lines = readFileSync(chatPath, 'utf8').split('\n').filter((l) => l.trim());
+  const msgs = [];
+  lines.forEach((l, i) => {
+    const err = (m) => errors.push(`chat.jsonl ${i + 1}번째 줄: ${m}`);
+    let m;
+    try { m = JSON.parse(l); } catch { err('JSON 아님'); return; }
+    if (typeof m.id !== 'string' || !/^[\w-]+$/.test(m.id)) err('id 형식 오류');
+    else if (chatIds.has(m.id)) err(`id 중복 (${m.id})`);
+    else chatIds.add(m.id);
+    if (typeof m.ts !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(m.ts)) err('ts는 YYYY-MM-DDTHH:MM:SSZ');
+    if (typeof m.from !== 'string' || !m.from.trim() || m.from.length > 40) err('from 필수 (40자 이하)');
+    if (m.to !== undefined && (typeof m.to !== 'string' || !m.to.trim())) err('to는 문자열');
+    if (typeof m.text !== 'string' || !m.text.trim()) err('text 필수');
+    msgs.push(m);
+  });
+  msgs.forEach((m) => { if (m.reply !== undefined && !chatIds.has(m.reply)) errors.push(`chat.jsonl (${m.id}): reply 대상 없음 ${m.reply}`); });
+  chatN = lines.length;
+}
+
 if (errors.length) {
   console.error(errors.join('\n'));
   console.error(`\n실패: 오류 ${errors.length}건`);
   process.exit(1);
 }
-console.log(`통과: 링크 ${data.items.length}건, 이미지 ${gal.items.length}건`);
+console.log(`통과: 링크 ${data.items.length}건, 이미지 ${gal.items.length}건, 채팅 ${chatN}건`);

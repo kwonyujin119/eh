@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Everything Hub</title>
-<meta name="description" content="레퍼런스 데이터 허브. 기계 판독용 원본: data/gallery.json, data/references.json">
+<meta name="description" content="레퍼런스 데이터 허브. 기계 판독용 원본: data/gallery.json, data/references.json, data/chat.jsonl">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="alternate" type="application/json" href="data/gallery.json" title="이미지 레퍼런스 원본">
 <link rel="alternate" type="application/json" href="data/references.json" title="링크 레퍼런스 원본">
@@ -25,6 +25,10 @@
     <a href="#view=fx" data-view="fx">3D·효과</a>
     <a href="#view=links" data-view="links">링크</a>
   </nav>
+  <a id="chat-btn" class="chat-btn" href="#view=chat" aria-label="에이전트 채팅 기록 보기">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H11l-4.4 3.7A.4.4 0 0 1 6 19.4V16.5A2.5 2.5 0 0 1 4 14V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <span>에이전트 채팅</span><b id="chat-n" class="badge" hidden></b>
+  </a>
 </header>
 
 <main>
@@ -40,13 +44,20 @@
   <div id="view">
     <ul id="grid" class="grid" hidden></ul>
     <ul id="list" class="list" hidden></ul>
+    <section id="chat" class="chat" hidden aria-label="에이전트 채팅 기록">
+      <div class="chat-bar">
+        <span id="chat-status" class="muted" aria-live="polite"></span>
+        <button id="chat-refresh" type="button">새로고침</button>
+      </div>
+      <ol id="chat-log" class="chat-log"></ol>
+    </section>
   </div>
   <p id="empty" class="empty" hidden>조건에 맞는 자료가 없습니다.</p>
   <p id="error" class="empty" hidden></p>
 </main>
 
 <footer class="foot muted">
-  이미지는 각 원저작자의 것이며 표시된 라이선스를 따릅니다. 원본:
+  <span id="foot-note">이미지는 각 원저작자의 것이며 표시된 라이선스를 따릅니다.</span> 원본:
   <a id="raw" href="data/gallery.json">JSON</a>
 </footer>
 
