@@ -30,6 +30,7 @@
   const set = (patch) => { Object.assign(state, patch); writeHash(); render(); };
 
   const safeUrl = (u) => {
+    if (!u) return null;
     try {
       const url = new URL(u, location.href);
       return ['http:', 'https:'].includes(url.protocol) ? url : null;
