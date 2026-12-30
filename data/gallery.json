@@ -9,7 +9,7 @@
   "lastNo": {
     "trucks": 26,
     "firefighters": 65,
-    "made": 281,
+    "made": 283,
     "symbols": 24
   },
   "items": [
@@ -7834,6 +7834,40 @@
         "2026"
       ],
       "added": "2026-12-29"
+    },
+    {
+      "id": "made-282",
+      "no": 282,
+      "section": "made",
+      "title": "map 대시보드 배경 · orbit · 밤의 지구 궤도와 한반도, 고리 모양 우주정거장 (2026)",
+      "image": "images/made/made-282.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "배경",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-283",
+      "no": 283,
+      "section": "made",
+      "title": "map 대시보드 배경 · bay · 격납고 원형 발판과 하늘색 빛 고리 (2026)",
+      "image": "images/made/made-283.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "배경",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
     }
   ]
 }
