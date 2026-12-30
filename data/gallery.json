@@ -6807,400 +6807,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "symbols-001",
-      "no": 1,
-      "section": "symbols",
-      "title": "119 심벌",
-      "image": "images/symbols/symbols-001.png",
-      "width": 303,
-      "height": 224,
-      "page": "https://kwonyujin119.github.io/test0/assets/119%EC%8B%AC%EB%B2%8C-a26axy4.gif",
-      "author": "소방청",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 자료",
-      "tags": [
-        "심벌"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-002",
-      "no": 2,
-      "section": "symbols",
-      "title": "인천소방학교 · 인천소방본부 · 한국소방안전원 로고 띠",
-      "image": "images/symbols/symbols-002.png",
-      "width": 926,
-      "height": 88,
-      "page": "https://kwonyujin119.github.io/test0/assets/edu-logos-t.png",
-      "author": "인천소방학교 · 인천광역시 소방본부 · 한국소방안전원",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 자료",
-      "tags": [
-        "심벌"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-015",
-      "no": 3,
-      "section": "symbols",
-      "title": "소방 새매 휘장(금색)",
-      "image": "images/symbols/symbols-015.png",
-      "width": 301,
-      "height": 144,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-badge.png",
-      "author": "소방청",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-016",
-      "no": 4,
-      "section": "symbols",
-      "title": "인천소방 119 원형 심벌",
-      "image": "images/symbols/symbols-016.png",
-      "width": 136,
-      "height": 134,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-hq.png",
-      "author": "인천광역시 소방본부",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-017",
-      "no": 5,
-      "section": "symbols",
-      "title": "지휘역량강화센터 원형 엠블럼",
-      "image": "images/symbols/symbols-017.png",
-      "width": 520,
-      "height": 520,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-ictc.png",
-      "author": "인천소방학교 지휘역량강화센터",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-018",
-      "no": 6,
-      "section": "symbols",
-      "title": "인천소방학교 IFA 방패 엠블럼",
-      "image": "images/symbols/symbols-018.png",
-      "width": 483,
-      "height": 520,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-ifa.png",
-      "author": "인천소방학교",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-019",
-      "no": 7,
-      "section": "symbols",
-      "title": "대한민국 소방 119 육각 심벌",
-      "image": "images/symbols/symbols-019.jpg",
-      "width": 340,
-      "height": 389,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-kfs.png",
-      "author": "소방청",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-020",
-      "no": 8,
-      "section": "symbols",
-      "title": "지휘역량강화센터 ICTC 엠블럼",
-      "image": "images/symbols/symbols-020.png",
-      "width": 260,
-      "height": 259,
-      "page": "https://kwonyujin119.github.io/test0/assets/image-sgeghaa.png",
-      "author": "인천소방학교 지휘역량강화센터",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 2027년도 현장지휘관 자격인증제 운영계획(설문 슬라이드 추가본) 1장",
-      "tags": [
-        "심벌",
-        "2027년도 현장지휘관 자격인증제 운영계획"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-021",
-      "no": 9,
-      "section": "symbols",
-      "title": "한국소방안전원 로고(가로형)",
-      "image": "images/symbols/symbols-021.png",
-      "width": 648,
-      "height": 156,
-      "page": "https://kwonyujin119.github.io/test0/assets/kfsi-logo-h.png",
-      "author": "한국소방안전원",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 202. 소방계획의 수립 (소방계획 수립, 자위소방대) 1장",
-      "tags": [
-        "심벌",
-        "202. 소방계획의 수립"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-022",
-      "no": 10,
-      "section": "symbols",
-      "title": "한국소방안전원 심벌 마크",
-      "image": "images/symbols/symbols-022.png",
-      "width": 161,
-      "height": 156,
-      "page": "https://kwonyujin119.github.io/test0/assets/logo-kfsi-mark.png",
-      "author": "한국소방안전원",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 201A. 소방 교육 훈련(최종) 3장",
-      "tags": [
-        "심벌",
-        "201A. 소방 교육 훈련"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-003",
-      "no": 11,
-      "section": "symbols",
-      "title": "예장계급장 1번",
-      "image": "images/symbols/symbols-003.png",
-      "width": 345,
-      "height": 152,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-1.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-004",
-      "no": 12,
-      "section": "symbols",
-      "title": "예장계급장 2번",
-      "image": "images/symbols/symbols-004.png",
-      "width": 347,
-      "height": 146,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-10.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-005",
-      "no": 13,
-      "section": "symbols",
-      "title": "예장계급장 3번",
-      "image": "images/symbols/symbols-005.png",
-      "width": 346,
-      "height": 146,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-11.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-006",
-      "no": 14,
-      "section": "symbols",
-      "title": "예장계급장 4번",
-      "image": "images/symbols/symbols-006.png",
-      "width": 346,
-      "height": 146,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-12.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-007",
-      "no": 15,
-      "section": "symbols",
-      "title": "예장계급장 5번",
-      "image": "images/symbols/symbols-007.png",
-      "width": 346,
-      "height": 151,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-2.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-008",
-      "no": 16,
-      "section": "symbols",
-      "title": "예장계급장 6번",
-      "image": "images/symbols/symbols-008.png",
-      "width": 344,
-      "height": 151,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-3.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-009",
-      "no": 17,
-      "section": "symbols",
-      "title": "예장계급장 7번",
-      "image": "images/symbols/symbols-009.png",
-      "width": 342,
-      "height": 151,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-4.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-010",
-      "no": 18,
-      "section": "symbols",
-      "title": "예장계급장 8번",
-      "image": "images/symbols/symbols-010.png",
-      "width": 335,
-      "height": 152,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-5.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-011",
-      "no": 19,
-      "section": "symbols",
-      "title": "예장계급장 9번",
-      "image": "images/symbols/symbols-011.png",
-      "width": 336,
-      "height": 151,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-6.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-012",
-      "no": 20,
-      "section": "symbols",
-      "title": "예장계급장 10번",
-      "image": "images/symbols/symbols-012.png",
-      "width": 336,
-      "height": 152,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-7.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-013",
-      "no": 21,
-      "section": "symbols",
-      "title": "예장계급장 11번",
-      "image": "images/symbols/symbols-013.png",
-      "width": 337,
-      "height": 150,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-8.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-014",
-      "no": 22,
-      "section": "symbols",
-      "title": "예장계급장 12번",
-      "image": "images/symbols/symbols-014.png",
-      "width": 346,
-      "height": 146,
-      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-9.webp",
-      "author": "소방청(소방공무원 예장 계급장)",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
-      "tags": [
-        "심벌",
-        "008. 소방 레퍼런스"
-      ],
-      "added": "2026-12-26"
-    },
-    {
       "id": "firefighters-074",
       "no": 57,
       "section": "firefighters",
@@ -7465,46 +7071,6 @@
         "2026"
       ],
       "added": "2026-12-26"
-    },
-    {
-      "id": "symbols-023",
-      "no": 23,
-      "section": "symbols",
-      "title": "인천소방학교 심벌+글자 결합 로고(가로형)",
-      "image": "images/symbols/symbols-023.png",
-      "width": 1200,
-      "height": 273,
-      "page": "https://kwonyujin119.github.io/test0/sim/field-command/opening.html",
-      "author": "인천소방학교",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "몰입형 훈련 화면용 · 공식 엠블럼에 기관명을 붙여 만든 결합형(밝은 배경용, 투명 PNG)",
-      "tags": [
-        "심벌",
-        "로고",
-        "인천소방학교",
-        "심벌+글자"
-      ],
-      "added": "2026-12-27"
-    },
-    {
-      "id": "symbols-024",
-      "no": 24,
-      "section": "symbols",
-      "title": "지휘역량강화센터 심벌+글자 결합 로고(가로형)",
-      "image": "images/symbols/symbols-024.png",
-      "width": 1200,
-      "height": 217,
-      "page": "https://kwonyujin119.github.io/test0/sim/field-command/opening.html",
-      "author": "인천소방학교 지휘역량강화센터",
-      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
-      "source": "몰입형 훈련 화면용 · 공식 엠블럼에 기관명을 붙여 만든 결합형(밝은 배경용, 투명 PNG)",
-      "tags": [
-        "심벌",
-        "로고",
-        "지휘역량강화센터",
-        "심벌+글자"
-      ],
-      "added": "2026-12-27"
     },
     {
       "id": "trucks-022",
@@ -7868,6 +7434,452 @@
         "2026"
       ],
       "added": "2026-12-30"
+    },
+    {
+      "id": "symbols-001",
+      "no": 1,
+      "section": "symbols",
+      "title": "119 심벌",
+      "image": "images/symbols/symbols-001.png",
+      "width": 303,
+      "height": 224,
+      "page": "https://kwonyujin119.github.io/test0/assets/119%EC%8B%AC%EB%B2%8C-a26axy4.gif",
+      "author": "소방청",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 자료",
+      "tags": [
+        "심벌"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-002",
+      "no": 2,
+      "section": "symbols",
+      "title": "인천소방학교 · 인천소방본부 · 한국소방안전원 로고 띠",
+      "image": "images/symbols/symbols-002.png",
+      "width": 926,
+      "height": 88,
+      "page": "https://kwonyujin119.github.io/test0/assets/edu-logos-t.png",
+      "author": "인천소방학교 · 인천광역시 소방본부 · 한국소방안전원",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 자료",
+      "tags": [
+        "심벌"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-015",
+      "no": 3,
+      "section": "symbols",
+      "title": "소방 새매 휘장(금색)",
+      "image": "images/symbols/symbols-015.png",
+      "width": 301,
+      "height": 144,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-badge.png",
+      "author": "소방청",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
+      "tags": [
+        "심벌",
+        "008. 소방 레퍼런스"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-016",
+      "no": 4,
+      "section": "symbols",
+      "title": "인천소방 119 원형 심벌",
+      "image": "images/symbols/symbols-016.png",
+      "width": 136,
+      "height": 134,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-hq.png",
+      "author": "인천광역시 소방본부",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
+      "tags": [
+        "심벌",
+        "008. 소방 레퍼런스"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-017",
+      "no": 5,
+      "section": "symbols",
+      "title": "지휘역량강화센터 원형 엠블럼",
+      "image": "images/symbols/symbols-017.png",
+      "width": 520,
+      "height": 520,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-ictc.png",
+      "author": "인천소방학교 지휘역량강화센터",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
+      "tags": [
+        "심벌",
+        "008. 소방 레퍼런스"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-018",
+      "no": 6,
+      "section": "symbols",
+      "title": "인천소방학교 IFA 방패 엠블럼",
+      "image": "images/symbols/symbols-018.png",
+      "width": 483,
+      "height": 520,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-ifa.png",
+      "author": "인천소방학교",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
+      "tags": [
+        "심벌",
+        "008. 소방 레퍼런스"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-019",
+      "no": 7,
+      "section": "symbols",
+      "title": "대한민국 소방 119 육각 심벌",
+      "image": "images/symbols/symbols-019.jpg",
+      "width": 340,
+      "height": 389,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/sym-kfs.png",
+      "author": "소방청",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 3장",
+      "tags": [
+        "심벌",
+        "008. 소방 레퍼런스"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-020",
+      "no": 8,
+      "section": "symbols",
+      "title": "지휘역량강화센터 ICTC 엠블럼",
+      "image": "images/symbols/symbols-020.png",
+      "width": 260,
+      "height": 259,
+      "page": "https://kwonyujin119.github.io/test0/assets/image-sgeghaa.png",
+      "author": "인천소방학교 지휘역량강화센터",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 2027년도 현장지휘관 자격인증제 운영계획(설문 슬라이드 추가본) 1장",
+      "tags": [
+        "심벌",
+        "2027년도 현장지휘관 자격인증제 운영계획"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-021",
+      "no": 9,
+      "section": "symbols",
+      "title": "한국소방안전원 로고(가로형)",
+      "image": "images/symbols/symbols-021.png",
+      "width": 648,
+      "height": 156,
+      "page": "https://kwonyujin119.github.io/test0/assets/kfsi-logo-h.png",
+      "author": "한국소방안전원",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 202. 소방계획의 수립 (소방계획 수립, 자위소방대) 1장",
+      "tags": [
+        "심벌",
+        "202. 소방계획의 수립"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-022",
+      "no": 10,
+      "section": "symbols",
+      "title": "한국소방안전원 심벌 마크",
+      "image": "images/symbols/symbols-022.png",
+      "width": 161,
+      "height": 156,
+      "page": "https://kwonyujin119.github.io/test0/assets/logo-kfsi-mark.png",
+      "author": "한국소방안전원",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 201A. 소방 교육 훈련(최종) 3장",
+      "tags": [
+        "심벌",
+        "201A. 소방 교육 훈련"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-023",
+      "no": 23,
+      "section": "symbols",
+      "title": "인천소방학교 심벌+글자 결합 로고(가로형)",
+      "image": "images/symbols/symbols-023.png",
+      "width": 1200,
+      "height": 273,
+      "page": "https://kwonyujin119.github.io/test0/sim/field-command/opening.html",
+      "author": "인천소방학교",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "몰입형 훈련 화면용 · 공식 엠블럼에 기관명을 붙여 만든 결합형(밝은 배경용, 투명 PNG)",
+      "tags": [
+        "심벌",
+        "로고",
+        "인천소방학교",
+        "심벌+글자"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "symbols-024",
+      "no": 24,
+      "section": "symbols",
+      "title": "지휘역량강화센터 심벌+글자 결합 로고(가로형)",
+      "image": "images/symbols/symbols-024.png",
+      "width": 1200,
+      "height": 217,
+      "page": "https://kwonyujin119.github.io/test0/sim/field-command/opening.html",
+      "author": "인천소방학교 지휘역량강화센터",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "몰입형 훈련 화면용 · 공식 엠블럼에 기관명을 붙여 만든 결합형(밝은 배경용, 투명 PNG)",
+      "tags": [
+        "심벌",
+        "로고",
+        "지휘역량강화센터",
+        "심벌+글자"
+      ],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "symbols-003",
+      "no": 11,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방사시보",
+      "image": "images/symbols/symbols-003.png",
+      "width": 345,
+      "height": 152,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-1.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방사시보"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-007",
+      "no": 15,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방사",
+      "image": "images/symbols/symbols-007.png",
+      "width": 346,
+      "height": 151,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-2.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방사"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-008",
+      "no": 16,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방교",
+      "image": "images/symbols/symbols-008.png",
+      "width": 344,
+      "height": 151,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-3.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방교"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-009",
+      "no": 17,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방장",
+      "image": "images/symbols/symbols-009.png",
+      "width": 342,
+      "height": 151,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-4.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방장"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-010",
+      "no": 18,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방위",
+      "image": "images/symbols/symbols-010.png",
+      "width": 335,
+      "height": 152,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-5.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방위"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-011",
+      "no": 19,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방경",
+      "image": "images/symbols/symbols-011.png",
+      "width": 336,
+      "height": 151,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-6.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방경"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-012",
+      "no": 20,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방령",
+      "image": "images/symbols/symbols-012.png",
+      "width": 336,
+      "height": 152,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-7.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방령"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-013",
+      "no": 21,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방정",
+      "image": "images/symbols/symbols-013.png",
+      "width": 337,
+      "height": 150,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-8.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방정"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-014",
+      "no": 22,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방준감",
+      "image": "images/symbols/symbols-014.png",
+      "width": 346,
+      "height": 146,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-9.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방준감"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-004",
+      "no": 12,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방감",
+      "image": "images/symbols/symbols-004.png",
+      "width": 347,
+      "height": 146,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-10.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방감"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-005",
+      "no": 13,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방정감",
+      "image": "images/symbols/symbols-005.png",
+      "width": 346,
+      "height": 146,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-11.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방정감"
+      ],
+      "added": "2026-12-26"
+    },
+    {
+      "id": "symbols-006",
+      "no": 14,
+      "section": "symbols",
+      "title": "예장 계급장 · 소방총감",
+      "image": "images/symbols/symbols-006.png",
+      "width": 346,
+      "height": 146,
+      "page": "https://kwonyujin119.github.io/test0/assets/fire-ref/dress-rank-12.webp",
+      "author": "소방청(소방공무원 예장 계급장)",
+      "license": "기관 상징물 · 원형 그대로 · 교육 참고용(상업 이용 · 변형 금지)",
+      "source": "PRES 교안 · 008. 소방 레퍼런스 19장",
+      "tags": [
+        "심벌",
+        "계급장",
+        "소방총감"
+      ],
+      "added": "2026-12-26"
     }
   ]
 }
