@@ -9,7 +9,7 @@
   "lastNo": {
     "trucks": 26,
     "firefighters": 65,
-    "made": 288,
+    "made": 290,
     "symbols": 24
   },
   "items": [
@@ -7945,6 +7945,42 @@
       "tags": [
         "map",
         "아이콘",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-289",
+      "no": 289,
+      "section": "made",
+      "title": "map 대시보드 배경 · V. Fire 화염 · 가로 PC용 (2026)",
+      "image": "images/made/made-289.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "배경",
+        "화염",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-290",
+      "no": 290,
+      "section": "made",
+      "title": "map 대시보드 배경 · V. Fire 화염 · 세로 휴대폰용 (2026)",
+      "image": "images/made/made-290.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "배경",
+        "화염",
         "AI 생성",
         "2026"
       ],
