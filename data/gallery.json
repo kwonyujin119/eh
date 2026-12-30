@@ -9,7 +9,7 @@
   "lastNo": {
     "trucks": 26,
     "firefighters": 65,
-    "made": 283,
+    "made": 288,
     "symbols": 24
   },
   "items": [
@@ -7862,6 +7862,93 @@
         "소방총감"
       ],
       "added": "2026-12-26"
+    },
+    {
+      "id": "made-284",
+      "no": 284,
+      "section": "made",
+      "title": "map 대시보드 캐릭터 시안 · 방화복 1 · 몸을 살짝 돌린 자세 (2026)",
+      "image": "images/made/made-284.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "캐릭터",
+        "방화복",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-285",
+      "no": 285,
+      "section": "made",
+      "title": "map 대시보드 캐릭터 시안 · 방화복 2 · 정면 자세 (2026)",
+      "image": "images/made/made-285.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "캐릭터",
+        "방화복",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-286",
+      "no": 286,
+      "section": "made",
+      "title": "map 앱 아이콘 시안 1 · 유리 질감 불꽃 (2026)",
+      "image": "images/made/made-286.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "아이콘",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-287",
+      "no": 287,
+      "section": "made",
+      "title": "map 앱 아이콘 시안 2 · 일식 고리와 디지털 입자 불꽃 (2026)",
+      "image": "images/made/made-287.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "아이콘",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "made-288",
+      "no": 288,
+      "section": "made",
+      "title": "map 앱 아이콘 시안 3 · 빛의 선으로 그린 불꽃 (2026)",
+      "image": "images/made/made-288.jpg",
+      "page": "https://kwonyujin119.github.io/map/",
+      "author": "map 대시보드 자료(AI 생성 이미지)",
+      "license": "자체 제작 · 교육용 자유 이용",
+      "tags": [
+        "map",
+        "아이콘",
+        "AI 생성",
+        "2026"
+      ],
+      "added": "2026-12-30"
     }
   ]
 }
